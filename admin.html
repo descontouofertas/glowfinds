@@ -114,7 +114,7 @@ function caption(p){
   return `✨ ${p.brand} ${p.title}\n\n${p.why}\n\n` +
     ((p.tags||[]).includes("kbeauty") ? "🇰🇷 K-beauty find\n" : "") +
     `🛒 Link in bio — search "${p.brand}" on our page\n\n` +
-    `Save this for your next order 💌 and follow @glowfinds for daily beauty finds.\n\n` +
+    `Save this for your next order 💌 and follow @glowfindshq for daily beauty finds.\n\n` +
     `#ad #affiliate #amazonfinds #beautyfinds ${hashtags[p.category]||""}`;
 }
 
@@ -162,7 +162,7 @@ function draw(c, p, W, H, img){
   const top = story ? 180 : 70;
   star(c, 96, top+26, 30, rose);
   c.fillStyle = ink; c.font = 'italic 600 64px Fraunces'; c.textBaseline = "alphabetic"; c.fillText("glow finds", 140, top+48);
-  c.font = '600 30px "DM Sans"'; c.fillStyle = "#6E5A63"; c.textAlign = "right"; c.fillText("@glowfinds", W-70, top+44); c.textAlign = "left";
+  c.font = '600 30px "DM Sans"'; c.fillStyle = "#6E5A63"; c.textAlign = "right"; c.fillText("@glowfindshq", W-70, top+44); c.textAlign = "left";
   // photo
   const ax = 60, ay = top + 100, aw = W-120, ah = story ? 900 : 640;
   c.fillStyle = blush; rr(c,ax,ay,aw,ah,48); c.fill();
