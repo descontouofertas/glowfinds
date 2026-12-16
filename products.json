@@ -404,23 +404,6 @@
    "added": "2026-12-16T14:53:00Z"
   },
   {
-   "id": "mighty-patch",
-   "store": "Amazon",
-   "brand": "Hero Cosmetics",
-   "title": "Mighty Patch Original",
-   "kind": "Pimple patches",
-   "category": "skincare",
-   "tags": [
-    "acne",
-    "budget"
-   ],
-   "why": "Hydrocolloid patches that flatten a pimple overnight and stop you from picking at it.",
-   "search": "Hero Cosmetics Mighty Patch Original",
-   "image": "",
-   "featured": false,
-   "added": "2026-12-16T14:52:00Z"
-  },
-  {
    "id": "truskin-vitc",
    "store": "Amazon",
    "brand": "TruSkin",
@@ -437,24 +420,6 @@
    "image": "p-truskin-vitc.jpg",
    "featured": false,
    "added": "2026-12-16T14:51:00Z"
-  },
-  {
-   "id": "ordinary-glycolic",
-   "store": "Amazon",
-   "brand": "The Ordinary",
-   "title": "Glycolic Acid 7% Exfoliating Toner",
-   "kind": "Exfoliating toner",
-   "category": "skincare",
-   "tags": [
-    "dark-spots",
-    "oily",
-    "budget"
-   ],
-   "why": "An evening exfoliating toner for smoother, brighter-looking skin. Start 2-3 nights a week.",
-   "search": "The Ordinary Glycolic Acid 7% Toning Solution",
-   "image": "",
-   "featured": false,
-   "added": "2026-12-16T14:50:00Z"
   },
   {
    "id": "biodance-mask",
@@ -633,22 +598,6 @@
    "added": "2026-12-16T14:39:00Z"
   },
   {
-   "id": "moroccanoil",
-   "store": "Amazon",
-   "brand": "Moroccanoil",
-   "title": "Treatment",
-   "kind": "Hair oil",
-   "category": "hair",
-   "tags": [
-    "dry"
-   ],
-   "why": "The cult argan-oil treatment that tames frizz, adds shine and smells amazing.",
-   "search": "Moroccanoil Treatment Original",
-   "image": "",
-   "featured": false,
-   "added": "2026-12-16T14:38:00Z"
-  },
-  {
    "id": "wet-brush",
    "store": "Amazon",
    "brand": "Wet Brush",
@@ -679,23 +628,6 @@
    "image": "p-kitsch-pillowcase.jpg",
    "featured": false,
    "added": "2026-12-16T14:36:00Z"
-  },
-  {
-   "id": "tree-hut-scrub",
-   "store": "Amazon",
-   "brand": "Tree Hut",
-   "title": "Shea Sugar Scrub",
-   "kind": "Body scrub",
-   "category": "body",
-   "tags": [
-    "budget",
-    "dry"
-   ],
-   "why": "A rich sugar scrub that leaves skin smooth and soft, in lots of fun scents.",
-   "search": "Tree Hut Shea Sugar Scrub",
-   "image": "",
-   "featured": false,
-   "added": "2026-12-16T14:35:00Z"
   },
   {
    "id": "fab-ultra-repair",
