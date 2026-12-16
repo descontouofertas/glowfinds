@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glow Finds | Skincare & beauty finds worth your money</title>
+<meta name="description" content="Hand-picked skincare, makeup and haircare finds. Short, honest notes on why each product is worth it, and where to get it.">
+<meta name="theme-color" content="#FBF5EF">
+<meta property="og:title" content="Glow Finds">
+<meta property="og:description" content="Skincare & beauty finds worth your money.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--cream:#FBF5EF;--paper:#FFFDFB;--ink:#2A1A22;--ink-2:#6E5A63;--rose:#C2475F;--blush:#F6DCD5;--peach:#F2C2A8;--sage:#DCE3D2;--line:#EADBD2;--r:22px}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}
+.serif{font-family:'Fraunces',Georgia,serif}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
+
+.strip{background:var(--ink);color:var(--cream);font-size:13px}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.strip a{color:var(--peach)}
+
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding-top:22px;padding-bottom:22px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{flex:none}
+.logo span{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:-.01em;line-height:1}
+.actions{flex:1 1 300px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+.search{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:0 16px;height:46px;flex:0 1 320px}
+.search input{border:0;outline:0;background:transparent;font:inherit;font-size:15px;width:100%;color:var(--ink)}
+.pill{height:46px;display:inline-flex;align-items:center;gap:8px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:transparent}
+.pill.dark{background:var(--ink);color:var(--cream)}
+
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;padding-top:28px;padding-bottom:56px}
+.hero h1{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(44px,6vw,80px);line-height:.98;letter-spacing:-.02em;margin:0 0 20px}
+.hero h1 em{color:var(--rose)}
+.hero p{font-size:18px;color:var(--ink-2);max-width:520px;margin:0 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.feat{position:relative;background:var(--blush);border-radius:32px;padding:28px;display:flex;flex-direction:column;gap:16px;text-decoration:none;min-height:480px;overflow:hidden}
+.feat .ph{flex:1;background:var(--paper);border-radius:24px;position:relative;min-height:300px;display:grid;place-items:center;overflow:hidden}
+.feat .ph img{max-width:78%;max-height:300px;object-fit:contain;transition:transform .4s ease}
+.feat:hover .ph img{transform:scale(1.05)}
+.feat .lbl{position:absolute;top:18px;left:18px;background:var(--ink);color:var(--cream);font-size:12px;font-weight:700;letter-spacing:.08em;padding:7px 12px;border-radius:999px;text-transform:uppercase}
+.feat .brand{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rose)}
+.feat h2{font-family:'Fraunces',serif;font-weight:400;font-size:28px;line-height:1.15;margin:0}
+.feat .why{margin:0;color:var(--ink-2)}
+.go{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+
+.bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--cream) 92%,transparent);backdrop-filter:blur(8px);border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-top:12px;padding-bottom:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-size:14px;font-weight:600;cursor:pointer}
+.chip small{opacity:.55;margin-left:5px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.chips.concerns .chip{height:34px;font-size:13px;background:transparent}
+.chips.concerns .chip[aria-pressed="true"]{background:var(--rose);border-color:var(--rose)}
+.bar .sep{width:1.5px;height:28px;background:var(--line)}
+
+main{padding-top:36px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{display:flex;flex-direction:column;background:var(--paper);border:1.5px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px rgba(42,26,34,.45)}
+.card .ph{aspect-ratio:1/1;background:#fff;position:relative;display:grid;place-items:center;overflow:hidden}
+.card .ph img{width:82%;height:82%;object-fit:contain}
+.tile{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:28px;text-align:center}
+.tile b{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:30px;line-height:1.05;color:var(--ink)}
+.tile small{font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--ink-2);max-width:90%}
+.tile svg{opacity:.9}
+.t-skincare{background:radial-gradient(circle at 30% 25%,#FFF6F1 0,#F6DCD5 70%)}
+.t-makeup{background:radial-gradient(circle at 30% 25%,#FFF1EC 0,#F2C2A8 75%)}
+.t-hair{background:radial-gradient(circle at 30% 25%,#F7F8F1 0,#DCE3D2 75%)}
+.t-body{background:radial-gradient(circle at 30% 25%,#FFF8EE 0,#F3E1C6 75%)}
+.t-tools{background:radial-gradient(circle at 30% 25%,#F6F1F7 0,#E3D6E6 75%)}
+.feat .ph .tile b{font-size:52px}
+.card .cat{position:absolute;top:12px;left:12px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:var(--sage)}
+.card .kb{position:absolute;top:12px;right:12px;font-size:11px;font-weight:700;padding:5px 9px;border-radius:999px;background:var(--peach)}
+.card .info{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1;border-top:1.5px solid var(--line)}
+.card .brand{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--rose)}
+.card h3{font-family:'Fraunces',serif;font-weight:400;font-size:20px;line-height:1.2;margin:0}
+.card .why{font-size:14px;color:var(--ink-2);margin:0}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.card .tags span{font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--cream);border:1px solid var(--line)}
+.card .go{margin-top:auto;padding-top:10px;font-size:14px}
+.empty{grid-column:1/-1;text-align:center;padding:56px 16px;background:var(--paper);border-radius:var(--r);border:1.5px dashed var(--line)}
+
+.how{margin-top:80px;background:var(--ink);color:var(--cream)}
+.how .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px 44px;padding-top:64px;padding-bottom:64px}
+.how h2{font-family:'Fraunces',serif;font-weight:400;font-size:44px;line-height:1;margin:0}
+.how h2 em{color:var(--peach)}
+.step b{display:block;font-size:19px;margin:8px 0 6px}
+.step span{color:#CDBFC5;font-size:15px}
+.step i{font-family:'Fraunces',serif;color:var(--peach);font-size:28px}
+
+.follow .wrap{display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;padding-top:56px;padding-bottom:20px}
+.follow h2{font-family:'Fraunces',serif;font-weight:400;font-size:36px;margin:0}
+footer .wrap{padding-top:28px;padding-bottom:44px;display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;font-size:13px;color:var(--ink-2)}
+footer p{margin:0;max-width:760px}
+footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr;gap:28px}
+  .feat{min-height:0}
+  .bar .sep{display:none}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .logo span{font-size:27px}
+  .strip .hide-m{display:none}
+  .search{flex:1 1 100%}
+  .actions{justify-content:flex-start}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .card .info{padding:12px}
+  .card h3{font-size:16px}
+  .card .why{font-size:13px}
+  .card .tags{display:none}
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+  .chip{flex:none}
+}
+</style>
+</head>
+<body>
+<div class="strip">
+  <div class="wrap">
+    <span>✦ Honest beauty finds, picked by people who work in beauty</span>
+    <span class="hide-m">We earn a small commission on purchases · <a href="disclosure.html">Disclosure</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="./" aria-label="Glow Finds home">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1c1.4 8.6 7.4 14.6 16 16-8.6 1.4-14.6 7.4-16 16-1.4-8.6-7.4-14.6-16-16C9.6 15.6 15.6 9.6 17 1z" fill="#C2475F"/></svg>
+      <span>glow finds</span>
+    </a>
+    <div class="actions">
+      <label class="search">
+        <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <span class="sr">Search products</span>
+        <input id="q" type="search" placeholder="Search: serum, sunscreen, lip…" autocomplete="off">
+      </label>
+      <a class="pill" id="igBtn" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="pill dark" id="ytBtn" href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Beauty finds <em>worth</em> your money.</h1>
+      <p>Skincare, makeup and hair products we'd actually recommend to a friend, each with a one-line reason why. No fluff, no 40-step routines.</p>
+      <div class="cta">
+        <a class="pill dark" href="#finds">Browse the finds</a>
+        <a class="pill" href="#how">How we pick</a>
+      </div>
+    </div>
+    <a class="feat" id="feat" href="#" target="_blank" rel="noopener sponsored" hidden>
+      <div class="ph"><img id="featImg" src="" alt=""><span class="lbl" id="featLbl">Find of the week</span></div>
+      <span class="brand" id="featBrand"></span>
+      <h2 id="featTitle"></h2>
+      <p class="why" id="featWhy"></p>
+      <span class="go" id="featGo"></span>
+    </a>
+  </div>
+</section>
+
+<div class="bar" id="finds">
+  <div class="wrap">
+    <div class="chips" role="group" aria-label="Filter by category" id="cats"></div>
+    <span class="sep" aria-hidden="true"></span>
+    <div class="chips concerns" role="group" aria-label="Filter by skin or hair concern" id="concerns"></div>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="grid" id="grid" aria-live="polite"></div>
+</main>
+
+<section class="how" id="how" aria-labelledby="howT">
+  <div class="wrap">
+    <h2 id="howT">How we <em>pick</em></h2>
+    <div class="step"><i>01</i><b>Ingredients first</b><span>We look at what's inside and who it's for, not the packaging or the hype.</span></div>
+    <div class="step"><i>02</i><b>Proven by real buyers</b><span>Only products with a long track record of good reviews make the list.</span></div>
+    <div class="step"><i>03</i><b>You buy from the store</b><span>Same price, same shipping, same returns. Our links never cost you extra.</span></div>
+  </div>
+</section>
+
+<section class="follow">
+  <div class="wrap">
+    <h2>New finds every day on our socials.</h2>
+    <div class="actions" style="flex:0 1 auto">
+      <a class="pill" id="igBtn2" href="#" target="_blank" rel="noopener">Follow on Instagram</a>
+      <a class="pill dark" id="ytBtn2" href="#" target="_blank" rel="noopener">Subscribe on YouTube</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Glow Finds contains affiliate links: if you buy through them, we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on the store's site and can change. This site does not give medical advice; patch-test new products and check with a dermatologist for skin conditions. © <span id="yr"></span> Glow Finds</p>
+    <nav aria-label="Site"><a href="disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav>
+  </div>
+</footer>
+
+<script>
+// ===== Settings =====
+const CONFIG = {
+  dataUrl: "products.json",
+  instagram: "https://www.instagram.com/glowfinds.daily/",
+  youtube: "https://www.youtube.com/@glowfindsdaily"
+};
+const CATS = [
+  {id:"all", name:"All"}, {id:"skincare", name:"Skincare"}, {id:"makeup", name:"Makeup"},
+  {id:"hair", name:"Hair"}, {id:"body", name:"Body"}, {id:"tools", name:"Tools"}
+];
+const CONCERNS = [
+  {id:"kbeauty", name:"K-Beauty"}, {id:"acne", name:"Acne-prone"}, {id:"dry", name:"Dry skin"},
+  {id:"oily", name:"Oily skin"}, {id:"dark-spots", name:"Dark spots"}, {id:"anti-aging", name:"Anti-aging"},
+  {id:"sensitive", name:"Sensitive"}, {id:"budget", name:"Under $20"}
+];
+
+let all = [], tag = "", cat = "all", data = {};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safe = u => /^https:\/\//i.test(u || "") ? u : "#";
+const catName = id => (CATS.find(c => c.id === id) || {name:id}).name;
+const tagName = id => (CONCERNS.find(c => c.id === id) || {name:id}).name;
+
+// Builds the store link. Amazon products use the ASIN + the Associates tag from products.json.
+function link(p){
+  if (p.asin){
+    const t = (data.amazon_tag || "").trim();
+    return "https://www.amazon.com/dp/" + encodeURIComponent(p.asin) + "/" + (t ? "?tag=" + encodeURIComponent(t) : "");
+  }
+  if (p.search){
+    const t = (data.amazon_tag || "").trim();
+    return "https://www.amazon.com/s?k=" + encodeURIComponent(p.search) + (t ? "&tag=" + encodeURIComponent(t) : "");
+  }
+  return safe(p.url);
+}
+const goText = p => "Check price on " + esc(p.store || "Amazon") + ' <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const dataAttrs = (p, where) => `data-id="${esc(p.id)}" data-store="${esc(p.store||"Amazon")}" data-cat="${esc(p.category)}" data-where="${where}"`;
+
+const SPARK = '<svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1c1.4 8.6 7.4 14.6 16 16-8.6 1.4-14.6 7.4-16 16-1.4-8.6-7.4-14.6-16-16C9.6 15.6 15.6 9.6 17 1z" fill="#C2475F"/></svg>';
+const tile = p => `<span class="tile t-${esc(p.category)}">${SPARK}<b>${esc(p.brand)}</b><small>${esc(p.kind || "")}</small></span>`;
+
+function card(p){
+  const img = p.image ? `<img src="${esc(safe(p.image))}" alt="${esc(p.brand + " " + p.title)}" loading="lazy">` : tile(p);
+  const tags = (p.tags||[]).filter(t => t !== "kbeauty").slice(0,3).map(t => `<span>${esc(tagName(t))}</span>`).join("");
+  return `<a class="card" href="${esc(link(p))}" target="_blank" rel="noopener sponsored nofollow" ${dataAttrs(p,"grid")}>
+    <div class="ph">${img}<span class="cat">${esc(catName(p.category))}</span>${(p.tags||[]).includes("kbeauty") ? '<span class="kb">K-Beauty</span>' : ""}</div>
+    <div class="info">
+      <span class="brand">${esc(p.brand)}</span>
+      <h3>${esc(p.title)}</h3>
+      <p class="why">${esc(p.why)}</p>
+      ${tags ? `<div class="tags">${tags}</div>` : ""}
+      <span class="go">${goText(p)}</span>
+    </div></a>`;
+}
+
+function featured(){
+  const p = all.find(x => x.featured) || all[0];
+  if (!p){ $("#feat").hidden = true; return; }
+  const f = $("#feat"); f.hidden = false; f.href = link(p);
+  Object.assign(f.dataset, {id:p.id, store:p.store||"Amazon", cat:p.category, where:"featured"});
+  const ph = $("#feat .ph");
+  ph.querySelectorAll(".tile").forEach(x => x.remove());
+  if (p.image){ $("#featImg").hidden = false; $("#featImg").src = safe(p.image); $("#featImg").alt = p.brand + " " + p.title; }
+  else { $("#featImg").hidden = true; ph.insertAdjacentHTML("afterbegin", tile(p)); }
+  $("#featBrand").textContent = p.brand; $("#featTitle").textContent = p.title;
+  $("#featWhy").textContent = p.why; $("#featGo").innerHTML = goText(p);
+}
+
+function list(){
+  const q = $("#q").value.trim().toLowerCase();
+  return all.filter(p =>
+    (cat === "all" || p.category === cat) &&
+    (!tag || (p.tags||[]).includes(tag)) &&
+    (!q || [p.brand, p.title, p.why, ...(p.tags||[])].join(" ").toLowerCase().includes(q)));
+}
+function render(){
+  const l = list();
+  $("#grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">No finds match that yet. Try another filter or search.</div>`;
+}
+function chips(){
+  $("#cats").innerHTML = CATS.map(c => {
+    const n = c.id === "all" ? all.length : all.filter(p => p.category === c.id).length;
+    return (c.id === "all" || n) ? `<button class="chip" type="button" data-c="${c.id}" aria-pressed="${c.id===cat}">${c.name}<small>${n}</small></button>` : "";
+  }).join("");
+  $("#concerns").innerHTML = CONCERNS.filter(c => all.some(p => (p.tags||[]).includes(c.id)))
+    .map(c => `<button class="chip" type="button" data-t="${c.id}" aria-pressed="${c.id===tag}">${c.name}</button>`).join("");
+  $("#cats").querySelectorAll(".chip").forEach(b => b.onclick = () => { cat = b.dataset.c; chips(); render(); });
+  $("#concerns").querySelectorAll(".chip").forEach(b => b.onclick = () => { tag = tag === b.dataset.t ? "" : b.dataset.t; chips(); render(); });
+}
+
+async function init(){
+  $("#yr").textContent = new Date().getFullYear();
+  ["#igBtn","#igBtn2"].forEach(s => $(s).href = CONFIG.instagram);
+  ["#ytBtn","#ytBtn2"].forEach(s => $(s).href = CONFIG.youtube);
+  try {
+    const r = await fetch(CONFIG.dataUrl + "?v=" + Date.now(), {cache:"no-store"});
+    data = await r.json();
+    all = (data.products || []).filter(p => !p.hidden).sort((a,b) => new Date(b.added) - new Date(a.added));
+  } catch(e){
+    $("#grid").innerHTML = `<div class="empty">We couldn't load the finds right now. Please try again in a moment.</div>`;
+    return;
+  }
+  featured(); chips(); render();
+  $("#q").addEventListener("input", render);
+}
+init();
+
+// Click tracking (Google Analytics "find_click" event), active once an ID is set in GA_ID
+const GA_ID = "";
+if (GA_ID){
+  const s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID; document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || []; window.gtag = function(){ dataLayer.push(arguments); };
+  gtag("js", new Date()); gtag("config", GA_ID, {anonymize_ip:true});
+  document.addEventListener("click", e => {
+    const a = e.target.closest && e.target.closest('a[rel~="sponsored"]'); if (!a) return;
+    gtag("event", "find_click", {product_id:a.dataset.id||"", store:a.dataset.store||"", category:a.dataset.cat||"", where:a.dataset.where||"", transport_type:"beacon"});
+  }, true);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Panneau | Glow Finds</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=DM+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--cream:#FBF5EF;--paper:#FFFDFB;--ink:#2A1A22;--ink-2:#6E5A63;--rose:#C2475F;--blush:#F6DCD5;--line:#EADBD2}
+*{box-sizing:border-box}body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:var(--cream);color:var(--ink)}
+.wrap{max-width:1000px;margin:0 auto;padding:24px 16px 48px}
+h1{font-family:'Fraunces',serif;font-style:italic;font-weight:600;margin:0 0 4px;font-size:32px}
+h2{font-size:18px;margin:0 0 12px}
+p.sub{margin:0 0 20px;color:var(--ink-2)}
+.panel{background:var(--paper);border:1.5px solid var(--line);border-radius:18px;padding:18px;margin-bottom:16px}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.full{grid-column:1/-1}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600}
+input,select,textarea{min-height:44px;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:500 15px 'DM Sans',sans-serif;color:var(--ink);background:#fff}
+textarea{min-height:70px;resize:vertical}
+:focus-visible{outline:3px solid var(--rose);outline-offset:1px}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.checks label{flex-direction:row;align-items:center;gap:6px;font-weight:500;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;background:#fff;cursor:pointer}
+.checks input{min-height:0}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+button{min-height:44px;padding:0 16px;border-radius:12px;border:1.5px solid var(--ink);background:#fff;font:700 14px 'DM Sans',sans-serif;cursor:pointer;color:var(--ink)}
+button.primary{background:var(--rose);border-color:var(--rose);color:#fff}
+button.dark{background:var(--ink);color:#fff}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.5px;color:var(--ink-2)}
+td img{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:8px;border:1px solid var(--line)}
+td button{min-height:34px;padding:0 10px;font-size:13px}
+.scroll{overflow-x:auto}
+.small{font-size:12px;color:var(--ink-2)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--blush)}
+.steps{margin:0;padding-left:20px;line-height:1.7;color:var(--ink-2);font-size:14px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+@media (max-width:640px){.form{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>glow finds · panneau</h1>
+  <p class="sub">Ajoutez des produits, copiez la légende Instagram (en anglais), générez les images post/story, puis téléchargez <b>products.json</b> pour mettre le site à jour.</p>
+
+  <section class="panel">
+    <h2>Identifiant Amazon Associates (US)</h2>
+    <div class="form">
+      <label class="full">Tracking ID (ex. : glowfinds-20). Laissez vide tant que le compte Amazon n'existe pas.
+        <input id="amzTag" placeholder="glowfinds-20" maxlength="40">
+      </label>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Nouveau produit</h2>
+    <form id="f" class="form">
+      <label class="full">Lien Amazon, ASIN ou mots-clés de recherche<input name="amz" required placeholder="https://www.amazon.com/dp/B00TTD9BRC, B00TTD9BRC ou « CeraVe Hydrating Cleanser »"></label>
+      <label class="full">Type de produit (affiché si pas de photo, anglais)<input name="kind" maxlength="40" placeholder="Face cleanser"></label>
+      <label>Marque<input name="brand" required maxlength="40" placeholder="CeraVe"></label>
+      <label>Nom du produit (anglais)<input name="title" required maxlength="80" placeholder="Hydrating Facial Cleanser"></label>
+      <label>Catégorie
+        <select name="category"><option value="skincare">Skincare</option><option value="makeup">Makeup</option><option value="hair">Hair</option><option value="body">Body</option><option value="tools">Tools</option></select>
+      </label>
+      <label>Lien de l'image (SiteStripe Amazon › Image)<input name="image" type="url" placeholder="https://m.media-amazon.com/images/I/....jpg"></label>
+      <label class="full">Pourquoi on l'aime (anglais, une phrase)<textarea name="why" required maxlength="160" placeholder="Gentle, non-foaming cleanser with ceramides that won't strip dry skin."></textarea></label>
+      <div class="full checks" id="tagBox"></div>
+      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" name="featured" style="min-height:0"> Mettre en avant (« Find of the week »)</label>
+      <div class="btns full"><button class="primary" type="submit">Ajouter</button><button type="reset">Effacer</button></div>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>Produits sur le site (<span id="n">0</span>)</h2>
+    <div class="scroll"><table>
+      <thead><tr><th></th><th>Produit</th><th>Actions</th></tr></thead>
+      <tbody id="tb"></tbody>
+    </table></div>
+    <div class="btns" style="margin-top:14px">
+      <button class="dark" id="dl" type="button">Télécharger products.json</button>
+      <button id="reload" type="button">Recharger depuis le site</button>
+      <label style="flex-direction:row;align-items:center;font-weight:700;border:1.5px solid var(--ink);border-radius:12px;padding:0 14px;min-height:44px;cursor:pointer">Importer un fichier<input id="imp" type="file" accept=".json,application/json" style="display:none"></label>
+    </div>
+    <p class="small" style="margin-bottom:0">Le brouillon reste enregistré dans ce navigateur.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Publier la mise à jour</h2>
+    <ol class="steps">
+      <li>Cliquez sur <b>Recharger depuis le site</b> pour partir de la version en ligne.</li>
+      <li>Ajoutez vos produits puis cliquez sur <b>Télécharger products.json</b>.</li>
+      <li>Sur GitHub, ouvrez le dossier <b>site</b>, puis <i>Add file › Upload files</i>, et envoyez le fichier. Le site se met à jour en 1 minute environ.</li>
+    </ol>
+  </section>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const KEY = "glowfinds_draft_v1";
+const TAGS = [["kbeauty","K-Beauty"],["acne","Acne-prone"],["dry","Dry skin"],["oily","Oily skin"],["dark-spots","Dark spots"],["anti-aging","Anti-aging"],["sensitive","Sensitive"],["budget","Under $20"]];
+let data = {updated:"", amazon_tag:"", products:[]};
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),1800);}
+function save(){ try{ localStorage.setItem(KEY, JSON.stringify(data)); }catch(e){} }
+const asinOf = s => { const m = String(s).match(/(?:\/dp\/|\/gp\/product\/|^)([A-Z0-9]{10})(?:[\/?]|$)/i); return m ? m[1].toUpperCase() : ""; };
+const hashtags = {skincare:"#skincare #skincareroutine #glowingskin",makeup:"#makeup #makeuplover #beautyfinds",hair:"#haircare #healthyhair #hairroutine",body:"#bodycare #selfcare #bodyroutine",tools:"#beautytools #skincaretools #beautytech"};
+
+function caption(p){
+  return `✨ ${p.brand} ${p.title}\n\n${p.why}\n\n` +
+    ((p.tags||[]).includes("kbeauty") ? "🇰🇷 K-beauty find\n" : "") +
+    `🛒 Link in bio — search "${p.brand}" on our page\n\n` +
+    `Save this for your next order 💌 and follow @glowfinds for daily beauty finds.\n\n` +
+    `#ad #affiliate #amazonfinds #beautyfinds ${hashtags[p.category]||""}`;
+}
+
+$("#tagBox").innerHTML = TAGS.map(([id,n]) => `<label><input type="checkbox" name="tags" value="${id}"> ${n}</label>`).join("");
+
+function render(){
+  $("#amzTag").value = data.amazon_tag || "";
+  $("#n").textContent = data.products.length;
+  const l = [...data.products].sort((a,b) => new Date(b.added) - new Date(a.added));
+  $("#tb").innerHTML = l.length ? l.map(p => `<tr>
+    <td>${p.image ? `<img src="${esc(p.image)}" alt="">` : ""}</td>
+    <td><b>${esc(p.brand)}</b> ${esc(p.title)} ${p.featured?'<span class="tag">en avant</span>':""}<br><span class="small">${esc(p.category)} · ${esc((p.tags||[]).join(", "))} · ${p.asin ? "ASIN " + esc(p.asin) : "recherche : " + esc(p.search||"")}</span></td>
+    <td><div class="btns">
+      <button type="button" data-a="cap" data-id="${esc(p.id)}">Copier légende</button>
+      <button type="button" data-a="feed" data-id="${esc(p.id)}">Image post</button>
+      <button type="button" data-a="story" data-id="${esc(p.id)}">Image story</button>
+      <button type="button" data-a="feat" data-id="${esc(p.id)}">${p.featured?"Retirer avant":"Mettre en avant"}</button>
+      <button type="button" data-a="del" data-id="${esc(p.id)}">Supprimer</button>
+    </div></td></tr>`).join("") : `<tr><td colspan="3" class="small">Aucun produit.</td></tr>`;
+  $("#tb").querySelectorAll("button").forEach(b => b.onclick = async () => {
+    const p = data.products.find(x => x.id === b.dataset.id); if (!p) return;
+    const a = b.dataset.a;
+    if (a === "del"){ if (!confirm("Supprimer ce produit ?")) return; data.products = data.products.filter(x => x !== p); save(); render(); toast("Supprimé"); }
+    else if (a === "feat"){ const on = !p.featured; data.products.forEach(x => x.featured = false); p.featured = on; save(); render(); }
+    else if (a === "feed" || a === "story") makeImage(p, a);
+    else { try{ await navigator.clipboard.writeText(caption(p)); toast("Légende copiée !"); }catch(e){ prompt("Copiez la légende :", caption(p)); } }
+  });
+}
+
+// ===== Images post (1080x1350) et story (1080x1920) =====
+function loadImg(url){ return new Promise(res => { if (!/^https:\/\//i.test(url||"")) return res(null); const i = new Image(); i.crossOrigin = "anonymous"; i.onload = () => res(i); i.onerror = () => res(null); i.src = url; }); }
+function rr(c,x,y,w,h,r){ c.beginPath(); c.moveTo(x+r,y); c.arcTo(x+w,y,x+w,y+h,r); c.arcTo(x+w,y+h,x,y+h,r); c.arcTo(x,y+h,x,y,r); c.arcTo(x,y,x+w,y,r); c.closePath(); }
+function wrapLines(c, txt, maxW, maxL){
+  const w = String(txt).split(/\s+/), out = []; let l = "";
+  for (const x of w){ const t = l ? l+" "+x : x; if (c.measureText(t).width > maxW && l){ out.push(l); l = x; } else l = t; }
+  if (l) out.push(l);
+  if (out.length > maxL){ out.length = maxL; let u = out[maxL-1]; while (c.measureText(u+"…").width > maxW && u.length) u = u.slice(0,-1); out[maxL-1] = u+"…"; }
+  return out;
+}
+function star(c,x,y,r,col){ c.fillStyle = col; c.beginPath(); c.moveTo(x,y-r); c.quadraticCurveTo(x,y,x+r,y); c.quadraticCurveTo(x,y,x,y+r); c.quadraticCurveTo(x,y,x-r,y); c.quadraticCurveTo(x,y,x,y-r); c.fill(); }
+function draw(c, p, W, H, img){
+  const story = H > 1500, ink="#2A1A22", rose="#C2475F", blush="#F6DCD5", cream="#FBF5EF";
+  c.fillStyle = cream; c.fillRect(0,0,W,H);
+  // en-tête
+  const top = story ? 180 : 70;
+  star(c, 96, top+26, 30, rose);
+  c.fillStyle = ink; c.font = 'italic 600 64px Fraunces'; c.textBaseline = "alphabetic"; c.fillText("glow finds", 140, top+48);
+  c.font = '600 30px "DM Sans"'; c.fillStyle = "#6E5A63"; c.textAlign = "right"; c.fillText("@glowfinds", W-70, top+44); c.textAlign = "left";
+  // photo
+  const ax = 60, ay = top + 100, aw = W-120, ah = story ? 900 : 640;
+  c.fillStyle = blush; rr(c,ax,ay,aw,ah,48); c.fill();
+  c.fillStyle = "#fff"; rr(c,ax+36,ay+36,aw-72,ah-72,36); c.fill();
+  if (img){ const s = Math.min((aw-150)/img.width,(ah-150)/img.height); const iw = img.width*s, ih = img.height*s; c.drawImage(img, ax+(aw-iw)/2, ay+(ah-ih)/2, iw, ih); }
+  else { c.fillStyle = rose; c.font = 'italic 400 72px Fraunces'; c.textAlign = "center"; c.fillText(p.brand, W/2, ay+ah/2+24); c.textAlign = "left"; }
+  // étiquette
+  const lbl = (p.tags||[]).includes("kbeauty") ? "K-BEAUTY FIND" : ({skincare:"SKINCARE FIND",makeup:"MAKEUP FIND",hair:"HAIR FIND",body:"BODY FIND",tools:"BEAUTY TOOL"}[p.category] || "BEAUTY FIND");
+  c.font = '700 28px "DM Sans"'; const lw = c.measureText(lbl).width + 48;
+  c.fillStyle = ink; rr(c, ax+60, ay+60, lw, 58, 29); c.fill(); c.fillStyle = cream; c.fillText(lbl, ax+84, ay+99);
+  // texte
+  let y = ay + ah + (story ? 110 : 84);
+  c.fillStyle = rose; c.font = '700 32px "DM Sans"'; c.fillText(p.brand.toUpperCase(), 70, y); y += story ? 84 : 72;
+  c.fillStyle = ink; c.font = '400 64px Fraunces';
+  for (const l of wrapLines(c, p.title, W-140, 2)){ c.fillText(l, 70, y); y += 74; }
+  y += story ? 30 : 6;
+  c.fillStyle = "#6E5A63"; c.font = '500 36px "DM Sans"';
+  for (const l of wrapLines(c, p.why, W-140, story ? 4 : 2)){ c.fillText(l, 70, y); y += 50; }
+  // bas
+  const fh = story ? 120 : 96, fy = H - fh - (story ? 170 : 60);
+  c.fillStyle = ink; rr(c, 60, fy, W-120, fh, fh/2); c.fill();
+  c.fillStyle = cream; c.font = (story ? '600 46px' : '600 40px') + ' "DM Sans"'; c.textAlign = "center";
+  c.fillText(story ? "Tap the link ✦ check the price" : "Link in bio ✦ check the price", W/2, fy + fh/2 + 15); c.textAlign = "left";
+  c.fillStyle = "#6E5A63"; c.font = '500 24px "DM Sans"'; c.textAlign = "center";
+  c.fillText("#ad · Affiliate link. We may earn a commission.", W/2, H - (story ? 110 : 22)); c.textAlign = "left";
+}
+async function makeImage(p, kind){
+  const W = 1080, H = kind === "story" ? 1920 : 1350;
+  try { await Promise.all([document.fonts.load('italic 600 64px Fraunces'), document.fonts.load('400 64px Fraunces'), document.fonts.load('700 32px "DM Sans"'), document.fonts.load('500 36px "DM Sans"')]); } catch(e){}
+  const cv = document.createElement("canvas"); cv.width = W; cv.height = H; const c = cv.getContext("2d");
+  const img = await loadImg(p.image); draw(c, p, W, H, img);
+  const blobOf = () => new Promise((res, rej) => { try { cv.toBlob(b => b ? res(b) : rej(new Error("empty")), "image/png"); } catch(e){ rej(e); } });
+  let blob; try { blob = await blobOf(); } catch(e){ draw(c, p, W, H, null); blob = await blobOf(); toast("La photo est bloquée par le site : image faite sans elle"); }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob);
+  a.download = `glowfinds-${kind}-${(p.brand+"-"+p.title).toLowerCase().replace(/[^a-z0-9]+/g,"-").slice(0,50)}.png`;
+  a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 3000);
+}
+
+$("#amzTag").addEventListener("change", e => { data.amazon_tag = e.target.value.trim(); save(); toast("Identifiant enregistré"); });
+$("#f").addEventListener("submit", e => {
+  e.preventDefault();
+  const fd = new FormData(e.target);
+  const raw = fd.get("amz").trim(), asin = asinOf(raw);
+  const search = asin ? "" : (/^https?:/i.test(raw) ? "" : raw);
+  if (!asin && !search){ toast("Collez un lien /dp/…, un ASIN ou des mots-clés"); return; }
+  if (asin && data.products.some(p => p.asin === asin)){ toast("Ce produit est déjà sur le site"); return; }
+  const p = {
+    id: asin ? asin.toLowerCase() : Date.now().toString(36), store: "Amazon",
+    ...(asin ? {asin} : {search}), kind: fd.get("kind").trim(),
+    brand: fd.get("brand").trim(), title: fd.get("title").trim(), category: fd.get("category"),
+    tags: fd.getAll("tags"), why: fd.get("why").trim(), image: (fd.get("image")||"").trim(),
+    featured: !!fd.get("featured"), added: new Date().toISOString()
+  };
+  if (p.featured) data.products.forEach(x => x.featured = false);
+  data.products.push(p); save(); render(); e.target.reset(); toast("Produit ajouté !");
+});
+$("#dl").onclick = () => {
+  data.updated = new Date().toISOString();
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type:"application/json"}));
+  a.download = "products.json"; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000); save(); toast("Fichier téléchargé !");
+};
+$("#reload").onclick = () => fromSite(true);
+$("#imp").onchange = async e => {
+  const f = e.target.files[0]; if (!f) return;
+  try { const d = JSON.parse(await f.text()); if (!Array.isArray(d.products)) throw 0; data = d; save(); render(); toast("Fichier importé"); }
+  catch(_){ toast("Fichier invalide"); }
+  e.target.value = "";
+};
+async function fromSite(force){
+  try { const r = await fetch("products.json?v=" + Date.now(), {cache:"no-store"}); const d = await r.json(); if (!Array.isArray(d.products)) throw 0; data = d; save(); render(); if (force) toast("Chargé depuis le site"); }
+  catch(e){ if (force) toast("Impossible de lire products.json"); render(); }
+}
+(function(){ let d = null; try { d = JSON.parse(localStorage.getItem(KEY)); } catch(e){} if (d && Array.isArray(d.products)){ data = d; render(); } else fromSite(false); })();
+</script>
+</body>
+</html>
