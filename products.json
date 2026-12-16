@@ -283,8 +283,8 @@
   {
    "id": "anua-cleansing-oil",
    "store": "Amazon",
-   "brand": "Anua",
-   "title": "Heartleaf Pore Control Cleansing Oil",
+   "brand": "SKIN1004",
+   "title": "Madagascar Centella Light Cleansing Oil",
    "kind": "Cleansing oil",
    "category": "skincare",
    "tags": [
@@ -292,9 +292,9 @@
     "oily",
     "sensitive"
    ],
-   "why": "Melts sunscreen and makeup, then rinses clean. The first step of a double cleanse, done right.",
-   "search": "Anua Heartleaf Pore Control Cleansing Oil",
-   "image": "",
+   "why": "A lightweight cleansing oil that melts makeup and sunscreen, then rinses off without a greasy film. Gentle enough for sensitive skin.",
+   "search": "SKIN1004 Madagascar Centella Light Cleansing Oil",
+   "image": "p-skin1004-oil.jpg",
    "featured": false,
    "added": "2026-12-16T14:59:00Z"
   },
@@ -302,17 +302,17 @@
    "id": "skin1004-centella",
    "store": "Amazon",
    "brand": "SKIN1004",
-   "title": "Madagascar Centella Light Cleansing Oil",
-   "kind": "Cleansing oil",
+   "title": "Madagascar Centella Teca Ampoule",
+   "kind": "Calming ampoule",
    "category": "skincare",
    "tags": [
     "kbeauty",
     "sensitive",
     "acne"
    ],
-   "why": "A lightweight cleansing oil that melts makeup and sunscreen, then rinses off without a greasy film. Gentle enough for sensitive skin.",
-   "search": "SKIN1004 Madagascar Centella Light Cleansing Oil",
-   "image": "p-skin1004-centella.jpg",
+   "why": "A concentrated centella ampoule that calms redness and stressed skin without feeling heavy.",
+   "search": "SKIN1004 Madagascar Centella Teca Ampoule",
+   "image": "p-skin1004-ampoule.jpg",
    "featured": false,
    "added": "2026-12-16T14:58:00Z"
   },
