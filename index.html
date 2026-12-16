@@ -246,6 +246,7 @@ let all = [], tag = "", cat = "all", data = {};
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => /^https:\/\//i.test(u || "") ? u : "#";
+const safeImg = u => /^https:\/\//i.test(u || "") || /^[a-z0-9][a-z0-9._-]*\.(jpg|jpeg|png|webp)$/i.test(u || "") ? u : "";
 const catName = id => (CATS.find(c => c.id === id) || {name:id}).name;
 const tagName = id => (CONCERNS.find(c => c.id === id) || {name:id}).name;
 
@@ -268,7 +269,7 @@ const SPARK = '<svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true
 const tile = p => `<span class="tile t-${esc(p.category)}">${SPARK}<b>${esc(p.brand)}</b><small>${esc(p.kind || "")}</small></span>`;
 
 function card(p){
-  const img = p.image ? `<img src="${esc(safe(p.image))}" alt="${esc(p.brand + " " + p.title)}" loading="lazy">` : tile(p);
+  const img = p.image ? `<img src="${esc(safeImg(p.image))}" alt="${esc(p.brand + " " + p.title)}" loading="lazy">` : tile(p);
   const tags = (p.tags||[]).filter(t => t !== "kbeauty").slice(0,3).map(t => `<span>${esc(tagName(t))}</span>`).join("");
   return `<a class="card" href="${esc(link(p))}" target="_blank" rel="noopener sponsored nofollow" ${dataAttrs(p,"grid")}>
     <div class="ph">${img}<span class="cat">${esc(catName(p.category))}</span>${(p.tags||[]).includes("kbeauty") ? '<span class="kb">K-Beauty</span>' : ""}</div>
@@ -288,7 +289,7 @@ function featured(){
   Object.assign(f.dataset, {id:p.id, store:p.store||"Amazon", cat:p.category, where:"featured"});
   const ph = $("#feat .ph");
   ph.querySelectorAll(".tile").forEach(x => x.remove());
-  if (p.image){ $("#featImg").hidden = false; $("#featImg").src = safe(p.image); $("#featImg").alt = p.brand + " " + p.title; }
+  if (p.image){ $("#featImg").hidden = false; $("#featImg").src = safeImg(p.image); $("#featImg").alt = p.brand + " " + p.title; }
   else { $("#featImg").hidden = true; ph.insertAdjacentHTML("afterbegin", tile(p)); }
   $("#featBrand").textContent = p.brand; $("#featTitle").textContent = p.title;
   $("#featWhy").textContent = p.why; $("#featGo").innerHTML = goText(p);
