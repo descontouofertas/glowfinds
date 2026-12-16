@@ -26,7 +26,7 @@
    "id": "cerave-cleanser",
    "store": "Amazon",
    "brand": "CeraVe",
-   "title": "Hydrating Facial Cleanser",
+   "title": "Hydrating Facial Cleanser 16 oz Refill",
    "kind": "Face cleanser",
    "category": "skincare",
    "tags": [
@@ -35,11 +35,11 @@
     "budget"
    ],
    "why": "Non-foaming cleanser with ceramides and hyaluronic acid. Cleans without that tight, stripped feeling.",
-   "search": "CeraVe Hydrating Facial Cleanser",
-   "image": "",
+   "search": "CeraVe Hydrating Cleanser 16oz Refill",
+   "image": "p-cerave-cleanser.jpg",
    "featured": false,
    "added": "2026-12-16T11:59:00Z",
-   "asin": "B01MSSDEPK"
+   "asin": "B0DHHCF6S9"
   },
   {
    "id": "pc-bha",
@@ -155,7 +155,7 @@
    "id": "cerave-cream",
    "store": "Amazon",
    "brand": "CeraVe",
-   "title": "Moisturizing Cream",
+   "title": "Moisturizing Cream 16 oz Refill",
    "kind": "Face & body cream",
    "category": "body",
    "tags": [
@@ -163,11 +163,12 @@
     "sensitive",
     "budget"
    ],
-   "why": "Rich, fragrance-free cream with ceramides for dry skin, from face to elbows. Big tub, small price.",
-   "search": "CeraVe Moisturizing Cream 16 oz",
-   "image": "",
+   "why": "Rich, fragrance-free cream with ceramides for dry skin, from face to elbows. The refill pouch tops up your tub for less.",
+   "search": "CeraVe Moisturizing Cream 16oz Refill",
+   "image": "p-cerave-cream.jpg",
    "featured": false,
-   "added": "2026-12-16T11:52:00Z"
+   "added": "2026-12-16T11:52:00Z",
+   "asin": "B0FH7FPFPB"
   },
   {
    "id": "sdj-bumbum",
