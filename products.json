@@ -663,5 +663,13 @@
    "featured": false,
    "added": "2026-12-16T14:33:00Z"
   }
+ ],
+ "amazon_tags": {
+  "com": "glowfindshq0d-20",
+  "fr": "",
+  "com.br": ""
+ },
+ "extra_files": [
+  "products-ae.json"
  ]
 }

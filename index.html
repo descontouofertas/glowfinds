@@ -63,6 +63,7 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;paddin
 .bar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--cream) 92%,transparent);backdrop-filter:blur(8px);border-top:1.5px solid var(--line);border-bottom:1.5px solid var(--line)}
 .bar .wrap{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;padding-top:12px;padding-bottom:12px}
 .chips{display:flex;gap:8px;flex-wrap:wrap}
+.more{text-align:center;padding:28px 0 8px}.more button{font:inherit;font-weight:600;font-size:15px;padding:13px 26px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}.more button:hover{background:var(--ink);color:#fff}.more p{margin:10px 0 0;font-size:13px;color:var(--ink-2)}
 .chip{height:40px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-size:14px;font-weight:600;cursor:pointer}
 .chip small{opacity:.55;margin-left:5px;font-weight:500}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--cream)}
@@ -192,11 +193,14 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
     <div class="chips" role="group" aria-label="Filter by category" id="cats"></div>
     <span class="sep" aria-hidden="true"></span>
     <div class="chips concerns" role="group" aria-label="Filter by skin or hair concern" id="concerns"></div>
+    <span class="sep" aria-hidden="true"></span>
+    <div class="chips concerns" role="group" aria-label="Filter by store" id="stores"></div>
   </div>
 </div>
 
 <main class="wrap">
   <div class="grid" id="grid" aria-live="polite"></div>
+  <div class="more"><button type="button" id="moreBtn" hidden>Show more finds</button><p id="countTxt"></p></div>
 </main>
 
 <section class="how" id="how" aria-labelledby="howT">
@@ -242,7 +246,8 @@ const CONCERNS = [
   {id:"sensitive", name:"Sensitive"}, {id:"budget", name:"Under $20"}
 ];
 
-let all = [], tag = "", cat = "all", data = {};
+let all = [], tag = "", cat = "all", store = "all", shown = 48, data = {};
+const PAGE = 48;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => /^https:\/\//i.test(u || "") ? u : "#";
@@ -251,7 +256,36 @@ const catName = id => (CATS.find(c => c.id === id) || {name:id}).name;
 const tagName = id => (CONCERNS.find(c => c.id === id) || {name:id}).name;
 
 // Builds the store link. Amazon products use the ASIN + the Associates tag from products.json.
+// Visitor country, guessed from the device's time zone and language (no tracking, no IP lookup).
+const COUNTRY = (() => {
+  try {
+    const tz = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
+    const lang = (navigator.languages && navigator.languages[0]) || navigator.language || "";
+    if (/^America\/(Cayenne)$/.test(tz)) return "GF";
+    if (/^(Europe\/Paris|Indian\/Reunion|America\/(Martinique|Guadeloupe))$/.test(tz)) return "FR";
+    if (/^America\/(Sao_Paulo|Belem|Fortaleza|Recife|Bahia|Manaus|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Maceio|Santarem|Noronha)$/.test(tz)) return "BR";
+    if (/^Europe\/London$/.test(tz)) return "GB";
+    if (/^Europe\/(Berlin)$/.test(tz)) return "DE";
+    if (/^America\/(New_York|Chicago|Denver|Los_Angeles|Phoenix|Anchorage|Detroit|Indiana|Boise)|^Pacific\/Honolulu$/.test(tz)) return "US";
+    const m = lang.match(/-([A-Z]{2})$/i); return m ? m[1].toUpperCase() : "US";
+  } catch(e){ return "US"; }
+})();
+// Which Amazon store serves each country. Guiana and other French overseas areas use amazon.fr.
+const AMZ = {US:"com", GF:"fr", FR:"fr", BR:"com.br", GB:"co.uk", DE:"de", CA:"ca", ES:"es", IT:"it", MX:"com.mx"};
+function amazonStore(){
+  const tld = AMZ[COUNTRY] || "com";
+  const tags = data.amazon_tags || {};
+  const t = (tld === "com" ? (tags.com || data.amazon_tag) : tags[tld]) || "";
+  return t ? {tld, tag:t} : {tld:"com", tag:(tags.com || data.amazon_tag || "")};
+}
+const LOCAL_AMAZON = () => amazonStore().tld !== "com" || COUNTRY === "US";
+
 function link(p){
+  if ((p.store||"Amazon") === "Amazon" && amazonStore().tld !== "com"){
+    const {tld, tag:t} = amazonStore();
+    const q = p.search || (p.brand + " " + p.title);
+    return "https://www.amazon." + tld + "/s?k=" + encodeURIComponent(q) + "&tag=" + encodeURIComponent(t);
+  }
   if (p.asin){
     const t = (data.amazon_tag || "").trim();
     return "https://www.amazon.com/dp/" + encodeURIComponent(p.asin) + "/" + (t ? "?tag=" + encodeURIComponent(t) : "");
@@ -299,13 +333,17 @@ function list(){
   const q = $("#q").value.trim().toLowerCase();
   return all.filter(p =>
     (cat === "all" || p.category === cat) &&
+    (store === "all" || (p.store||"Amazon") === store) &&
     (!tag || (p.tags||[]).includes(tag)) &&
     (!q || [p.brand, p.title, p.why, ...(p.tags||[])].join(" ").toLowerCase().includes(q)));
 }
 function render(){
   const l = list();
-  $("#grid").innerHTML = l.length ? l.map(card).join("") : `<div class="empty">No finds match that yet. Try another filter or search.</div>`;
+  $("#grid").innerHTML = l.length ? l.slice(0, shown).map(card).join("") : `<div class="empty">No finds match that yet. Try another filter or search.</div>`;
+  $("#moreBtn").hidden = l.length <= shown;
+  $("#countTxt").textContent = l.length ? `Showing ${Math.min(shown, l.length)} of ${l.length} finds` : "";
 }
+const reset = () => { shown = PAGE; };
 function chips(){
   $("#cats").innerHTML = CATS.map(c => {
     const n = c.id === "all" ? all.length : all.filter(p => p.category === c.id).length;
@@ -313,8 +351,11 @@ function chips(){
   }).join("");
   $("#concerns").innerHTML = CONCERNS.filter(c => all.some(p => (p.tags||[]).includes(c.id)))
     .map(c => `<button class="chip" type="button" data-t="${c.id}" aria-pressed="${c.id===tag}">${c.name}</button>`).join("");
-  $("#cats").querySelectorAll(".chip").forEach(b => b.onclick = () => { cat = b.dataset.c; chips(); render(); });
-  $("#concerns").querySelectorAll(".chip").forEach(b => b.onclick = () => { tag = tag === b.dataset.t ? "" : b.dataset.t; chips(); render(); });
+  const stores = [...new Set(all.map(p => p.store || "Amazon"))];
+  $("#stores").innerHTML = stores.length > 1 ? stores.map(st => `<button class="chip" type="button" data-s="${esc(st)}" aria-pressed="${st===store}">${esc(st)}</button>`).join("") : "";
+  $("#cats").querySelectorAll(".chip").forEach(b => b.onclick = () => { cat = b.dataset.c; reset(); chips(); render(); });
+  $("#concerns").querySelectorAll(".chip").forEach(b => b.onclick = () => { tag = tag === b.dataset.t ? "" : b.dataset.t; reset(); chips(); render(); });
+  $("#stores").querySelectorAll(".chip").forEach(b => b.onclick = () => { store = store === b.dataset.s ? "all" : b.dataset.s; reset(); chips(); render(); });
 }
 
 async function init(){
@@ -324,13 +365,19 @@ async function init(){
   try {
     const r = await fetch(CONFIG.dataUrl + "?v=" + Date.now(), {cache:"no-store"});
     data = await r.json();
-    all = (data.products || []).filter(p => !p.hidden).sort((a,b) => new Date(b.added) - new Date(a.added));
+    for (const extra of (data.extra_files || [])) {
+      try { const x = await (await fetch(extra + "?v=" + Date.now(), {cache:"no-store"})).json(); data.products = (data.products || []).concat(x.products || []); } catch(e){}
+    }
+    const amzFirst = LOCAL_AMAZON();
+    const w = p => ((p.store||"Amazon")==="Amazon") === amzFirst ? 0 : 1;
+    all = (data.products || []).filter(p => !p.hidden).sort((a,b) => w(a) - w(b) || (b.rank||0) - (a.rank||0) || new Date(b.added) - new Date(a.added));
   } catch(e){
     $("#grid").innerHTML = `<div class="empty">We couldn't load the finds right now. Please try again in a moment.</div>`;
     return;
   }
   featured(); chips(); render();
-  $("#q").addEventListener("input", render);
+  $("#q").addEventListener("input", () => { reset(); render(); });
+  $("#moreBtn").onclick = () => { shown += PAGE; render(); };
 }
 init();
 
