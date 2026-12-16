@@ -373,16 +373,16 @@
    "id": "neutrogena-hydroboost",
    "store": "Amazon",
    "brand": "Neutrogena",
-   "title": "Hydro Boost Water Gel",
+   "title": "Hydro Boost Gel Cream",
    "kind": "Gel moisturizer",
    "category": "skincare",
    "tags": [
-    "oily",
-    "budget"
+    "budget",
+    "dry"
    ],
-   "why": "Bouncy gel moisturizer with hyaluronic acid. Hydration without the grease, great for oily skin.",
-   "search": "Neutrogena Hydro Boost Water Gel",
-   "image": "",
+   "why": "A richer take on the cult gel moisturizer, with hyaluronic acid. Deep hydration that still sinks in fast, great for normal to dry skin.",
+   "search": "Neutrogena Hydro Boost Gel Cream",
+   "image": "p-neutrogena-hydroboost.jpg",
    "featured": false,
    "added": "2026-12-16T14:54:00Z"
   },
@@ -399,7 +399,7 @@
    ],
    "why": "The original makeup-removing micellar water. No rinse, no sting, very gentle.",
    "search": "Bioderma Sensibio H2O Micellar Water",
-   "image": "",
+   "image": "p-bioderma-micellar.jpg",
    "featured": false,
    "added": "2026-12-16T14:53:00Z"
   },
