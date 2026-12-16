@@ -1,728 +1,733 @@
 {
-  "updated": "2026-12-16T18:24:22.721739Z",
-  "amazon_tag": "glowfindshq0d-20",
-  "products": [
-    {
-      "id": "cosrx-snail",
-      "store": "Amazon",
-      "brand": "COSRX",
-      "title": "Advanced Snail 96 Mucin Power Essence",
-      "kind": "Hydrating essence",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry",
-        "sensitive",
-        "budget"
-      ],
-      "why": "A lightweight snail essence that hydrates and calms. The K-beauty classic that started a thousand routines.",
-      "search": "COSRX Advanced Snail 96 Mucin Power Essence",
-      "image": "",
-      "featured": true,
-      "added": "2026-12-16T12:00:00Z"
-    },
-    {
-      "id": "cerave-cleanser",
-      "store": "Amazon",
-      "brand": "CeraVe",
-      "title": "Hydrating Facial Cleanser",
-      "kind": "Face cleanser",
-      "category": "skincare",
-      "tags": [
-        "dry",
-        "sensitive",
-        "budget"
-      ],
-      "why": "Non-foaming cleanser with ceramides and hyaluronic acid. Cleans without that tight, stripped feeling.",
-      "search": "CeraVe Hydrating Facial Cleanser",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:59:00Z"
-    },
-    {
-      "id": "pc-bha",
-      "store": "Amazon",
-      "brand": "Paula's Choice",
-      "title": "Skin Perfecting 2% BHA Liquid Exfoliant",
-      "kind": "Leave-on exfoliant",
-      "category": "skincare",
-      "tags": [
-        "acne",
-        "oily"
-      ],
-      "why": "Salicylic acid that works inside the pore to clear clogs and smooth bumpy texture, without scrubbing.",
-      "search": "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:58:00Z"
-    },
-    {
-      "id": "lrp-anthelios",
-      "store": "Amazon",
-      "brand": "La Roche-Posay",
-      "title": "Anthelios Melt-in Milk Sunscreen SPF 60",
-      "kind": "Face & body SPF",
-      "category": "skincare",
-      "tags": [
-        "sensitive",
-        "dark-spots",
-        "anti-aging"
-      ],
-      "why": "Broad-spectrum SPF 60 that sensitive skin tends to tolerate well. Daily SPF is the best anti-aging step there is.",
-      "search": "La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:57:00Z"
-    },
-    {
-      "id": "boj-sun",
-      "store": "Amazon",
-      "brand": "Beauty of Joseon",
-      "title": "Relief Sun: Rice + Probiotics SPF 50+",
-      "kind": "Daily sunscreen",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry",
-        "budget"
-      ],
-      "why": "Feels like a light moisturizer, leaves no white cast. The sunscreen people actually finish.",
-      "search": "Beauty of Joseon Relief Sun Rice Probiotics SPF 50",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:56:00Z"
-    },
-    {
-      "id": "anua-toner",
-      "store": "Amazon",
-      "brand": "Anua",
-      "title": "Heartleaf 77% Soothing Toner",
-      "kind": "Calming toner",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "sensitive",
-        "acne"
-      ],
-      "why": "A gentle, watery toner built around heartleaf extract to calm redness-prone, easily irritated skin.",
-      "search": "Anua Heartleaf 77% Soothing Toner",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:55:00Z"
-    },
-    {
-      "id": "ordinary-niacinamide",
-      "store": "Amazon",
-      "brand": "The Ordinary",
-      "title": "Niacinamide 10% + Zinc 1%",
-      "kind": "Pore serum",
-      "category": "skincare",
-      "tags": [
-        "oily",
-        "acne",
-        "budget"
-      ],
-      "why": "A budget serum that targets the look of enlarged pores, excess oil and blemishes.",
-      "search": "The Ordinary Niacinamide 10% + Zinc 1%",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:54:00Z"
-    },
-    {
-      "id": "laneige-lip",
-      "store": "Amazon",
-      "brand": "LANEIGE",
-      "title": "Lip Sleeping Mask",
-      "kind": "Overnight lip mask",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry"
-      ],
-      "why": "Slather it on before bed and wake up to soft, smooth lips. The cult lip mask for a reason.",
-      "search": "LANEIGE Lip Sleeping Mask",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:53:00Z"
-    },
-    {
-      "id": "cerave-cream",
-      "store": "Amazon",
-      "brand": "CeraVe",
-      "title": "Moisturizing Cream",
-      "kind": "Face & body cream",
-      "category": "body",
-      "tags": [
-        "dry",
-        "sensitive",
-        "budget"
-      ],
-      "why": "Rich, fragrance-free cream with ceramides for dry skin, from face to elbows. Big tub, small price.",
-      "search": "CeraVe Moisturizing Cream 16 oz",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:52:00Z"
-    },
-    {
-      "id": "sdj-bumbum",
-      "store": "Amazon",
-      "brand": "Sol de Janeiro",
-      "title": "Brazilian Bum Bum Cream",
-      "kind": "Body cream",
-      "category": "body",
-      "tags": [
-        "dry"
-      ],
-      "why": "Fast-absorbing body cream with the famous pistachio-caramel scent people stop you to ask about.",
-      "search": "Sol de Janeiro Brazilian Bum Bum Cream",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:51:00Z"
-    },
-    {
-      "id": "elf-halo",
-      "store": "Amazon",
-      "brand": "e.l.f. Cosmetics",
-      "title": "Halo Glow Liquid Filter",
-      "kind": "Glow booster",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Wear it alone, under foundation or mixed in for a soft-focus, lit-from-within glow.",
-      "search": "e.l.f. Halo Glow Liquid Filter",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:50:00Z"
-    },
-    {
-      "id": "maybelline-skyhigh",
-      "store": "Amazon",
-      "brand": "Maybelline",
-      "title": "Lash Sensational Sky High Mascara",
-      "kind": "Lengthening mascara",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Flexible brush that reaches every lash for long, separated lashes without clumps.",
-      "search": "Maybelline Lash Sensational Sky High Mascara",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:49:00Z"
-    },
-    {
-      "id": "olaplex-3",
-      "store": "Amazon",
-      "brand": "Olaplex",
-      "title": "No. 3 Hair Perfector",
-      "kind": "Bond repair treatment",
-      "category": "hair",
-      "tags": [],
-      "why": "At-home pre-shampoo treatment for hair that's been bleached, colored or heat-styled a lot.",
-      "search": "Olaplex No. 3 Hair Perfector",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:48:00Z"
-    },
-    {
-      "id": "mielle-rosemary",
-      "store": "Amazon",
-      "brand": "Mielle",
-      "title": "Rosemary Mint Scalp & Hair Strengthening Oil",
-      "kind": "Scalp & hair oil",
-      "category": "hair",
-      "tags": [
-        "budget"
-      ],
-      "why": "Rosemary oil blend for scalp massages and the ends of dry hair. A viral favorite that's easy to try.",
-      "search": "Mielle Rosemary Mint Scalp Hair Strengthening Oil",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:47:00Z"
-    },
-    {
-      "id": "revlon-onestep",
-      "store": "Amazon",
-      "brand": "Revlon",
-      "title": "One-Step Volumizer Hair Dryer Brush",
-      "kind": "Hot air brush",
-      "category": "tools",
-      "tags": [],
-      "why": "Dries and volumizes in one go for a salon-style blowout at home, without a round brush.",
-      "search": "Revlon One-Step Volumizer Hair Dryer Brush",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T11:46:00Z"
-    },
-    {
-      "id": "medicube-zero-pore",
-      "store": "Amazon",
-      "brand": "medicube",
-      "title": "Zero Pore Pad 2.0",
-      "kind": "Toner pads",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "oily",
-        "acne"
-      ],
-      "why": "Textured toner pads with gentle acids that help with the look of pores and rough skin. A TikTok-famous K-beauty pick.",
-      "search": "medicube Zero Pore Pad 2.0",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T15:00:00Z"
-    },
-    {
-      "id": "anua-cleansing-oil",
-      "store": "Amazon",
-      "brand": "Anua",
-      "title": "Heartleaf Pore Control Cleansing Oil",
-      "kind": "Cleansing oil",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "oily",
-        "sensitive"
-      ],
-      "why": "Melts sunscreen and makeup, then rinses clean. The first step of a double cleanse, done right.",
-      "search": "Anua Heartleaf Pore Control Cleansing Oil",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:59:00Z"
-    },
-    {
-      "id": "skin1004-centella",
-      "store": "Amazon",
-      "brand": "SKIN1004",
-      "title": "Madagascar Centella Ampoule",
-      "kind": "Calming ampoule",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "sensitive",
-        "acne"
-      ],
-      "why": "A light, watery centella ampoule that calms redness and stressed skin without feeling heavy.",
-      "search": "SKIN1004 Madagascar Centella Ampoule",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:58:00Z"
-    },
-    {
-      "id": "torriden-serum",
-      "store": "Amazon",
-      "brand": "Torriden",
-      "title": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
-      "kind": "Hydrating serum",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry",
-        "sensitive"
-      ],
-      "why": "Plumping hyaluronic acid serum that layers under anything. Dehydrated skin drinks it up.",
-      "search": "Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:57:00Z"
-    },
-    {
-      "id": "roundlab-birch-sun",
-      "store": "Amazon",
-      "brand": "Round Lab",
-      "title": "Birch Juice Moisturizing Sunscreen SPF 45",
-      "kind": "Daily sunscreen",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry"
-      ],
-      "why": "A dewy, moisturizing Korean sunscreen with no white cast. Feels like skincare, not SPF.",
-      "search": "Round Lab Birch Juice Moisturizing Sunscreen",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:56:00Z"
-    },
-    {
-      "id": "lrp-double-repair",
-      "store": "Amazon",
-      "brand": "La Roche-Posay",
-      "title": "Toleriane Double Repair Face Moisturizer",
-      "kind": "Face moisturizer",
-      "category": "skincare",
-      "tags": [
-        "sensitive",
-        "dry",
-        "budget"
-      ],
-      "why": "A simple, fragrance-free moisturizer with ceramides and niacinamide that most skin types get along with.",
-      "search": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:55:00Z"
-    },
-    {
-      "id": "neutrogena-hydroboost",
-      "store": "Amazon",
-      "brand": "Neutrogena",
-      "title": "Hydro Boost Water Gel",
-      "kind": "Gel moisturizer",
-      "category": "skincare",
-      "tags": [
-        "oily",
-        "budget"
-      ],
-      "why": "Bouncy gel moisturizer with hyaluronic acid. Hydration without the grease, great for oily skin.",
-      "search": "Neutrogena Hydro Boost Water Gel",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:54:00Z"
-    },
-    {
-      "id": "bioderma-micellar",
-      "store": "Amazon",
-      "brand": "Bioderma",
-      "title": "Sensibio H2O Micellar Water",
-      "kind": "Micellar water",
-      "category": "skincare",
-      "tags": [
-        "sensitive",
-        "budget"
-      ],
-      "why": "The original makeup-removing micellar water. No rinse, no sting, very gentle.",
-      "search": "Bioderma Sensibio H2O Micellar Water",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:53:00Z"
-    },
-    {
-      "id": "mighty-patch",
-      "store": "Amazon",
-      "brand": "Hero Cosmetics",
-      "title": "Mighty Patch Original",
-      "kind": "Pimple patches",
-      "category": "skincare",
-      "tags": [
-        "acne",
-        "budget"
-      ],
-      "why": "Hydrocolloid patches that flatten a pimple overnight and stop you from picking at it.",
-      "search": "Hero Cosmetics Mighty Patch Original",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:52:00Z"
-    },
-    {
-      "id": "truskin-vitc",
-      "store": "Amazon",
-      "brand": "TruSkin",
-      "title": "Vitamin C Serum",
-      "kind": "Vitamin C serum",
-      "category": "skincare",
-      "tags": [
-        "dark-spots",
-        "anti-aging",
-        "budget"
-      ],
-      "why": "A best-selling vitamin C serum for a brighter, more even-looking tone at a friendly price.",
-      "search": "TruSkin Vitamin C Serum for Face",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:51:00Z"
-    },
-    {
-      "id": "ordinary-glycolic",
-      "store": "Amazon",
-      "brand": "The Ordinary",
-      "title": "Glycolic Acid 7% Exfoliating Toner",
-      "kind": "Exfoliating toner",
-      "category": "skincare",
-      "tags": [
-        "dark-spots",
-        "oily",
-        "budget"
-      ],
-      "why": "An evening exfoliating toner for smoother, brighter-looking skin. Start 2-3 nights a week.",
-      "search": "The Ordinary Glycolic Acid 7% Toning Solution",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:50:00Z"
-    },
-    {
-      "id": "biodance-mask",
-      "store": "Amazon",
-      "brand": "Biodance",
-      "title": "Bio-Collagen Real Deep Mask",
-      "kind": "Overnight sheet mask",
-      "category": "skincare",
-      "tags": [
-        "kbeauty",
-        "dry",
-        "anti-aging"
-      ],
-      "why": "The viral overnight mask that turns clear as it absorbs. You wake up with plump, glassy skin.",
-      "search": "Biodance Bio-Collagen Real Deep Mask",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:49:00Z"
-    },
-    {
-      "id": "aquaphor-lip",
-      "store": "Amazon",
-      "brand": "Aquaphor",
-      "title": "Lip Repair",
-      "kind": "Lip balm",
-      "category": "skincare",
-      "tags": [
-        "dry",
-        "budget"
-      ],
-      "why": "Unfussy, fragrance-free balm that actually fixes chapped lips. Keep one in every bag.",
-      "search": "Aquaphor Lip Repair",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:48:00Z"
-    },
-    {
-      "id": "maybelline-age-rewind",
-      "store": "Amazon",
-      "brand": "Maybelline",
-      "title": "Instant Age Rewind Eraser Concealer",
-      "kind": "Concealer",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "The sponge-tip concealer that brightens under-eyes and covers spots. A drugstore classic.",
-      "search": "Maybelline Instant Age Rewind Eraser Concealer",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:47:00Z"
-    },
-    {
-      "id": "essence-lash-princess",
-      "store": "Amazon",
-      "brand": "essence",
-      "title": "Lash Princess False Lash Effect Mascara",
-      "kind": "Volumizing mascara",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Big, dramatic lashes for the price of a coffee. Regularly beats mascaras five times the price.",
-      "search": "essence Lash Princess False Lash Effect Mascara",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:46:00Z"
-    },
-    {
-      "id": "elf-power-grip",
-      "store": "Amazon",
-      "brand": "e.l.f. Cosmetics",
-      "title": "Power Grip Primer",
-      "kind": "Gripping primer",
-      "category": "makeup",
-      "tags": [
-        "budget",
-        "dry"
-      ],
-      "why": "A hydrating gel primer that makes makeup stick and last all day. Doubles as a glow base.",
-      "search": "e.l.f. Power Grip Primer",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:45:00Z"
-    },
-    {
-      "id": "nyx-butter-gloss",
-      "store": "Amazon",
-      "brand": "NYX Professional Makeup",
-      "title": "Butter Gloss",
-      "kind": "Lip gloss",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Creamy, non-sticky gloss in dozens of shades. Comfortable enough to wear all day.",
-      "search": "NYX Butter Gloss",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:44:00Z"
-    },
-    {
-      "id": "loreal-lash-paradise",
-      "store": "Amazon",
-      "brand": "L'Oréal Paris",
-      "title": "Voluminous Lash Paradise Mascara",
-      "kind": "Lengthening mascara",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Soft, fluffy volume and length that builds without clumping. A long-time bestseller.",
-      "search": "L'Oreal Paris Voluminous Lash Paradise Mascara",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:43:00Z"
-    },
-    {
-      "id": "milani-baked-blush",
-      "store": "Amazon",
-      "brand": "Milani",
-      "title": "Baked Blush",
-      "kind": "Powder blush",
-      "category": "makeup",
-      "tags": [
-        "budget"
-      ],
-      "why": "Beautiful, buildable glow blush. The shade Luminoso is famous for flattering almost everyone.",
-      "search": "Milani Baked Blush Luminoso",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:42:00Z"
-    },
-    {
-      "id": "rt-sponge",
-      "store": "Amazon",
-      "brand": "Real Techniques",
-      "title": "Miracle Complexion Sponge",
-      "kind": "Makeup sponge",
-      "category": "tools",
-      "tags": [
-        "budget"
-      ],
-      "why": "A soft blending sponge for a seamless, skin-like foundation finish. Use it damp.",
-      "search": "Real Techniques Miracle Complexion Sponge",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:41:00Z"
-    },
-    {
-      "id": "tweezerman-slant",
-      "store": "Amazon",
-      "brand": "Tweezerman",
-      "title": "Slant Tweezer",
-      "kind": "Tweezers",
-      "category": "tools",
-      "tags": [],
-      "why": "Precise, perfectly aligned tips that grab every hair. Lasts for years.",
-      "search": "Tweezerman Slant Tweezer",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:40:00Z"
-    },
-    {
-      "id": "k18-mask",
-      "store": "Amazon",
-      "brand": "K18",
-      "title": "Leave-In Molecular Repair Hair Mask",
-      "kind": "Leave-in treatment",
-      "category": "hair",
-      "tags": [],
-      "why": "A 4-minute leave-in treatment that helps repair hair damaged by bleach, color and heat.",
-      "search": "K18 Leave-In Molecular Repair Hair Mask",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:39:00Z"
-    },
-    {
-      "id": "moroccanoil",
-      "store": "Amazon",
-      "brand": "Moroccanoil",
-      "title": "Treatment",
-      "kind": "Hair oil",
-      "category": "hair",
-      "tags": [
-        "dry"
-      ],
-      "why": "The cult argan-oil treatment that tames frizz, adds shine and smells amazing.",
-      "search": "Moroccanoil Treatment Original",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:38:00Z"
-    },
-    {
-      "id": "wet-brush",
-      "store": "Amazon",
-      "brand": "Wet Brush",
-      "title": "Original Detangler Brush",
-      "kind": "Detangling brush",
-      "category": "tools",
-      "tags": [
-        "budget"
-      ],
-      "why": "Glides through wet or dry knots with far less pulling and breakage. Great for all hair types.",
-      "search": "Wet Brush Original Detangler",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:37:00Z"
-    },
-    {
-      "id": "kitsch-pillowcase",
-      "store": "Amazon",
-      "brand": "Kitsch",
-      "title": "Satin Pillowcase",
-      "kind": "Satin pillowcase",
-      "category": "hair",
-      "tags": [
-        "budget"
-      ],
-      "why": "Less friction means less frizz, fewer creases and longer-lasting blowouts. An easy upgrade.",
-      "search": "Kitsch Satin Pillowcase",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:36:00Z"
-    },
-    {
-      "id": "tree-hut-scrub",
-      "store": "Amazon",
-      "brand": "Tree Hut",
-      "title": "Shea Sugar Scrub",
-      "kind": "Body scrub",
-      "category": "body",
-      "tags": [
-        "budget",
-        "dry"
-      ],
-      "why": "A rich sugar scrub that leaves skin smooth and soft, in lots of fun scents.",
-      "search": "Tree Hut Shea Sugar Scrub",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:35:00Z"
-    },
-    {
-      "id": "fab-ultra-repair",
-      "store": "Amazon",
-      "brand": "First Aid Beauty",
-      "title": "Ultra Repair Cream",
-      "kind": "Rescue cream",
-      "category": "body",
-      "tags": [
-        "dry",
-        "sensitive"
-      ],
-      "why": "A thick, soothing cream with colloidal oatmeal for very dry, rough or irritated patches.",
-      "search": "First Aid Beauty Ultra Repair Cream",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:34:00Z"
-    },
-    {
-      "id": "eos-body-lotion",
-      "store": "Amazon",
-      "brand": "eos",
-      "title": "Shea Better Body Lotion Vanilla Cashmere",
-      "kind": "Body lotion",
-      "category": "body",
-      "tags": [
-        "budget",
-        "dry"
-      ],
-      "why": "Lightweight 24-hour body lotion with a cozy vanilla scent people keep re-buying.",
-      "search": "eos Shea Better Body Lotion Vanilla Cashmere",
-      "image": "",
-      "featured": false,
-      "added": "2026-12-16T14:33:00Z"
-    }
-  ]
+ "updated": "2026-12-16T18:24:22.721739Z",
+ "amazon_tag": "glowfindshq0d-20",
+ "products": [
+  {
+   "id": "cosrx-snail",
+   "store": "Amazon",
+   "brand": "COSRX",
+   "title": "Advanced Snail 96 Mucin Power Essence",
+   "kind": "Hydrating essence",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry",
+    "sensitive",
+    "budget"
+   ],
+   "why": "A lightweight snail essence that hydrates and calms. The K-beauty classic that started a thousand routines.",
+   "search": "COSRX Advanced Snail 96 Mucin Power Essence",
+   "image": "",
+   "featured": true,
+   "added": "2026-12-16T12:00:00Z",
+   "asin": "B00PBX3L7K"
+  },
+  {
+   "id": "cerave-cleanser",
+   "store": "Amazon",
+   "brand": "CeraVe",
+   "title": "Hydrating Facial Cleanser",
+   "kind": "Face cleanser",
+   "category": "skincare",
+   "tags": [
+    "dry",
+    "sensitive",
+    "budget"
+   ],
+   "why": "Non-foaming cleanser with ceramides and hyaluronic acid. Cleans without that tight, stripped feeling.",
+   "search": "CeraVe Hydrating Facial Cleanser",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:59:00Z",
+   "asin": "B01MSSDEPK"
+  },
+  {
+   "id": "pc-bha",
+   "store": "Amazon",
+   "brand": "Paula's Choice",
+   "title": "Skin Perfecting 2% BHA Liquid Exfoliant",
+   "kind": "Leave-on exfoliant",
+   "category": "skincare",
+   "tags": [
+    "acne",
+    "oily"
+   ],
+   "why": "Salicylic acid that works inside the pore to clear clogs and smooth bumpy texture, without scrubbing.",
+   "search": "Paula's Choice Skin Perfecting 2% BHA Liquid Exfoliant",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:58:00Z",
+   "asin": "B00949CTQQ"
+  },
+  {
+   "id": "lrp-anthelios",
+   "store": "Amazon",
+   "brand": "La Roche-Posay",
+   "title": "Anthelios Melt-in Milk Sunscreen SPF 60",
+   "kind": "Face & body SPF",
+   "category": "skincare",
+   "tags": [
+    "sensitive",
+    "dark-spots",
+    "anti-aging"
+   ],
+   "why": "Broad-spectrum SPF 60 that sensitive skin tends to tolerate well. Daily SPF is the best anti-aging step there is.",
+   "search": "La Roche-Posay Anthelios Melt-in Milk Sunscreen SPF 60",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:57:00Z",
+   "asin": "B002CML1VG"
+  },
+  {
+   "id": "boj-sun",
+   "store": "Amazon",
+   "brand": "Beauty of Joseon",
+   "title": "Relief Sun: Rice + Probiotics SPF 50+",
+   "kind": "Daily sunscreen",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry",
+    "budget"
+   ],
+   "why": "Feels like a light moisturizer, leaves no white cast. The sunscreen people actually finish.",
+   "search": "Beauty of Joseon Relief Sun Rice Probiotics SPF 50",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:56:00Z"
+  },
+  {
+   "id": "anua-toner",
+   "store": "Amazon",
+   "brand": "Anua",
+   "title": "Heartleaf 77% Soothing Toner",
+   "kind": "Calming toner",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "sensitive",
+    "acne"
+   ],
+   "why": "A gentle, watery toner built around heartleaf extract to calm redness-prone, easily irritated skin.",
+   "search": "Anua Heartleaf 77% Soothing Toner",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:55:00Z",
+   "asin": "B08CMS8P67"
+  },
+  {
+   "id": "ordinary-niacinamide",
+   "store": "Amazon",
+   "brand": "The Ordinary",
+   "title": "Niacinamide 10% + Zinc 1%",
+   "kind": "Pore serum",
+   "category": "skincare",
+   "tags": [
+    "oily",
+    "acne",
+    "budget"
+   ],
+   "why": "A budget serum that targets the look of enlarged pores, excess oil and blemishes.",
+   "search": "The Ordinary Niacinamide 10% + Zinc 1%",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:54:00Z"
+  },
+  {
+   "id": "laneige-lip",
+   "store": "Amazon",
+   "brand": "LANEIGE",
+   "title": "Lip Sleeping Mask",
+   "kind": "Overnight lip mask",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry"
+   ],
+   "why": "Slather it on before bed and wake up to soft, smooth lips. The cult lip mask for a reason.",
+   "search": "LANEIGE Lip Sleeping Mask",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:53:00Z"
+  },
+  {
+   "id": "cerave-cream",
+   "store": "Amazon",
+   "brand": "CeraVe",
+   "title": "Moisturizing Cream",
+   "kind": "Face & body cream",
+   "category": "body",
+   "tags": [
+    "dry",
+    "sensitive",
+    "budget"
+   ],
+   "why": "Rich, fragrance-free cream with ceramides for dry skin, from face to elbows. Big tub, small price.",
+   "search": "CeraVe Moisturizing Cream 16 oz",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:52:00Z"
+  },
+  {
+   "id": "sdj-bumbum",
+   "store": "Amazon",
+   "brand": "Sol de Janeiro",
+   "title": "Brazilian Bum Bum Cream",
+   "kind": "Body cream",
+   "category": "body",
+   "tags": [
+    "dry"
+   ],
+   "why": "Fast-absorbing body cream with the famous pistachio-caramel scent people stop you to ask about.",
+   "search": "Sol de Janeiro Brazilian Bum Bum Cream",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:51:00Z"
+  },
+  {
+   "id": "elf-halo",
+   "store": "Amazon",
+   "brand": "e.l.f. Cosmetics",
+   "title": "Halo Glow Liquid Filter",
+   "kind": "Glow booster",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Wear it alone, under foundation or mixed in for a soft-focus, lit-from-within glow.",
+   "search": "e.l.f. Halo Glow Liquid Filter",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:50:00Z"
+  },
+  {
+   "id": "maybelline-skyhigh",
+   "store": "Amazon",
+   "brand": "Maybelline",
+   "title": "Lash Sensational Sky High Mascara",
+   "kind": "Lengthening mascara",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Flexible brush that reaches every lash for long, separated lashes without clumps.",
+   "search": "Maybelline Lash Sensational Sky High Mascara",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:49:00Z"
+  },
+  {
+   "id": "olaplex-3",
+   "store": "Amazon",
+   "brand": "Olaplex",
+   "title": "No. 3 Hair Perfector",
+   "kind": "Bond repair treatment",
+   "category": "hair",
+   "tags": [],
+   "why": "At-home pre-shampoo treatment for hair that's been bleached, colored or heat-styled a lot.",
+   "search": "Olaplex No. 3 Hair Perfector",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:48:00Z"
+  },
+  {
+   "id": "mielle-rosemary",
+   "store": "Amazon",
+   "brand": "Mielle",
+   "title": "Rosemary Mint Scalp & Hair Strengthening Oil",
+   "kind": "Scalp & hair oil",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "Rosemary oil blend for scalp massages and the ends of dry hair. A viral favorite that's easy to try.",
+   "search": "Mielle Rosemary Mint Scalp Hair Strengthening Oil",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:47:00Z"
+  },
+  {
+   "id": "revlon-onestep",
+   "store": "Amazon",
+   "brand": "Revlon",
+   "title": "One-Step Volumizer Hair Dryer Brush",
+   "kind": "Hot air brush",
+   "category": "tools",
+   "tags": [],
+   "why": "Dries and volumizes in one go for a salon-style blowout at home, without a round brush.",
+   "search": "Revlon One-Step Volumizer Hair Dryer Brush",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T11:46:00Z"
+  },
+  {
+   "id": "medicube-zero-pore",
+   "store": "Amazon",
+   "brand": "medicube",
+   "title": "Zero Pore Pad 2.0",
+   "kind": "Toner pads",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "oily",
+    "acne"
+   ],
+   "why": "Textured toner pads with gentle acids that help with the look of pores and rough skin. A TikTok-famous K-beauty pick.",
+   "search": "medicube Zero Pore Pad 2.0",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T15:00:00Z"
+  },
+  {
+   "id": "anua-cleansing-oil",
+   "store": "Amazon",
+   "brand": "Anua",
+   "title": "Heartleaf Pore Control Cleansing Oil",
+   "kind": "Cleansing oil",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "oily",
+    "sensitive"
+   ],
+   "why": "Melts sunscreen and makeup, then rinses clean. The first step of a double cleanse, done right.",
+   "search": "Anua Heartleaf Pore Control Cleansing Oil",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:59:00Z"
+  },
+  {
+   "id": "skin1004-centella",
+   "store": "Amazon",
+   "brand": "SKIN1004",
+   "title": "Madagascar Centella Ampoule",
+   "kind": "Calming ampoule",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "sensitive",
+    "acne"
+   ],
+   "why": "A light, watery centella ampoule that calms redness and stressed skin without feeling heavy.",
+   "search": "SKIN1004 Madagascar Centella Ampoule",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:58:00Z"
+  },
+  {
+   "id": "torriden-serum",
+   "store": "Amazon",
+   "brand": "Torriden",
+   "title": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+   "kind": "Hydrating serum",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry",
+    "sensitive"
+   ],
+   "why": "Plumping hyaluronic acid serum that layers under anything. Dehydrated skin drinks it up.",
+   "search": "Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:57:00Z"
+  },
+  {
+   "id": "roundlab-birch-sun",
+   "store": "Amazon",
+   "brand": "Round Lab",
+   "title": "Birch Juice Moisturizing Sunscreen SPF 45",
+   "kind": "Daily sunscreen",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry"
+   ],
+   "why": "A dewy, moisturizing Korean sunscreen with no white cast. Feels like skincare, not SPF.",
+   "search": "Round Lab Birch Juice Moisturizing Sunscreen",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:56:00Z"
+  },
+  {
+   "id": "lrp-double-repair",
+   "store": "Amazon",
+   "brand": "La Roche-Posay",
+   "title": "Toleriane Double Repair Face Moisturizer",
+   "kind": "Face moisturizer",
+   "category": "skincare",
+   "tags": [
+    "sensitive",
+    "dry",
+    "budget"
+   ],
+   "why": "A simple, fragrance-free moisturizer with ceramides and niacinamide that most skin types get along with.",
+   "search": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:55:00Z"
+  },
+  {
+   "id": "neutrogena-hydroboost",
+   "store": "Amazon",
+   "brand": "Neutrogena",
+   "title": "Hydro Boost Water Gel",
+   "kind": "Gel moisturizer",
+   "category": "skincare",
+   "tags": [
+    "oily",
+    "budget"
+   ],
+   "why": "Bouncy gel moisturizer with hyaluronic acid. Hydration without the grease, great for oily skin.",
+   "search": "Neutrogena Hydro Boost Water Gel",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:54:00Z"
+  },
+  {
+   "id": "bioderma-micellar",
+   "store": "Amazon",
+   "brand": "Bioderma",
+   "title": "Sensibio H2O Micellar Water",
+   "kind": "Micellar water",
+   "category": "skincare",
+   "tags": [
+    "sensitive",
+    "budget"
+   ],
+   "why": "The original makeup-removing micellar water. No rinse, no sting, very gentle.",
+   "search": "Bioderma Sensibio H2O Micellar Water",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:53:00Z"
+  },
+  {
+   "id": "mighty-patch",
+   "store": "Amazon",
+   "brand": "Hero Cosmetics",
+   "title": "Mighty Patch Original",
+   "kind": "Pimple patches",
+   "category": "skincare",
+   "tags": [
+    "acne",
+    "budget"
+   ],
+   "why": "Hydrocolloid patches that flatten a pimple overnight and stop you from picking at it.",
+   "search": "Hero Cosmetics Mighty Patch Original",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:52:00Z"
+  },
+  {
+   "id": "truskin-vitc",
+   "store": "Amazon",
+   "brand": "TruSkin",
+   "title": "Vitamin C Serum",
+   "kind": "Vitamin C serum",
+   "category": "skincare",
+   "tags": [
+    "dark-spots",
+    "anti-aging",
+    "budget"
+   ],
+   "why": "A best-selling vitamin C serum for a brighter, more even-looking tone at a friendly price.",
+   "search": "TruSkin Vitamin C Serum for Face",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:51:00Z"
+  },
+  {
+   "id": "ordinary-glycolic",
+   "store": "Amazon",
+   "brand": "The Ordinary",
+   "title": "Glycolic Acid 7% Exfoliating Toner",
+   "kind": "Exfoliating toner",
+   "category": "skincare",
+   "tags": [
+    "dark-spots",
+    "oily",
+    "budget"
+   ],
+   "why": "An evening exfoliating toner for smoother, brighter-looking skin. Start 2-3 nights a week.",
+   "search": "The Ordinary Glycolic Acid 7% Toning Solution",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:50:00Z"
+  },
+  {
+   "id": "biodance-mask",
+   "store": "Amazon",
+   "brand": "Biodance",
+   "title": "Bio-Collagen Real Deep Mask",
+   "kind": "Overnight sheet mask",
+   "category": "skincare",
+   "tags": [
+    "kbeauty",
+    "dry",
+    "anti-aging"
+   ],
+   "why": "The viral overnight mask that turns clear as it absorbs. You wake up with plump, glassy skin.",
+   "search": "Biodance Bio-Collagen Real Deep Mask",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:49:00Z"
+  },
+  {
+   "id": "aquaphor-lip",
+   "store": "Amazon",
+   "brand": "Aquaphor",
+   "title": "Lip Repair",
+   "kind": "Lip balm",
+   "category": "skincare",
+   "tags": [
+    "dry",
+    "budget"
+   ],
+   "why": "Unfussy, fragrance-free balm that actually fixes chapped lips. Keep one in every bag.",
+   "search": "Aquaphor Lip Repair",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:48:00Z"
+  },
+  {
+   "id": "maybelline-age-rewind",
+   "store": "Amazon",
+   "brand": "Maybelline",
+   "title": "Instant Age Rewind Eraser Concealer",
+   "kind": "Concealer",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "The sponge-tip concealer that brightens under-eyes and covers spots. A drugstore classic.",
+   "search": "Maybelline Instant Age Rewind Eraser Concealer",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:47:00Z"
+  },
+  {
+   "id": "essence-lash-princess",
+   "store": "Amazon",
+   "brand": "essence",
+   "title": "Lash Princess False Lash Effect Mascara",
+   "kind": "Volumizing mascara",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Big, dramatic lashes for the price of a coffee. Regularly beats mascaras five times the price.",
+   "search": "essence Lash Princess False Lash Effect Mascara",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:46:00Z"
+  },
+  {
+   "id": "elf-power-grip",
+   "store": "Amazon",
+   "brand": "e.l.f. Cosmetics",
+   "title": "Power Grip Primer",
+   "kind": "Gripping primer",
+   "category": "makeup",
+   "tags": [
+    "budget",
+    "dry"
+   ],
+   "why": "A hydrating gel primer that makes makeup stick and last all day. Doubles as a glow base.",
+   "search": "e.l.f. Power Grip Primer",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:45:00Z"
+  },
+  {
+   "id": "nyx-butter-gloss",
+   "store": "Amazon",
+   "brand": "NYX Professional Makeup",
+   "title": "Butter Gloss",
+   "kind": "Lip gloss",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Creamy, non-sticky gloss in dozens of shades. Comfortable enough to wear all day.",
+   "search": "NYX Butter Gloss",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:44:00Z"
+  },
+  {
+   "id": "loreal-lash-paradise",
+   "store": "Amazon",
+   "brand": "L'Oréal Paris",
+   "title": "Voluminous Lash Paradise Mascara",
+   "kind": "Lengthening mascara",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Soft, fluffy volume and length that builds without clumping. A long-time bestseller.",
+   "search": "L'Oreal Paris Voluminous Lash Paradise Mascara",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:43:00Z"
+  },
+  {
+   "id": "milani-baked-blush",
+   "store": "Amazon",
+   "brand": "Milani",
+   "title": "Baked Blush",
+   "kind": "Powder blush",
+   "category": "makeup",
+   "tags": [
+    "budget"
+   ],
+   "why": "Beautiful, buildable glow blush. The shade Luminoso is famous for flattering almost everyone.",
+   "search": "Milani Baked Blush Luminoso",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:42:00Z"
+  },
+  {
+   "id": "rt-sponge",
+   "store": "Amazon",
+   "brand": "Real Techniques",
+   "title": "Miracle Complexion Sponge",
+   "kind": "Makeup sponge",
+   "category": "tools",
+   "tags": [
+    "budget"
+   ],
+   "why": "A soft blending sponge for a seamless, skin-like foundation finish. Use it damp.",
+   "search": "Real Techniques Miracle Complexion Sponge",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:41:00Z"
+  },
+  {
+   "id": "tweezerman-slant",
+   "store": "Amazon",
+   "brand": "Tweezerman",
+   "title": "Slant Tweezer",
+   "kind": "Tweezers",
+   "category": "tools",
+   "tags": [],
+   "why": "Precise, perfectly aligned tips that grab every hair. Lasts for years.",
+   "search": "Tweezerman Slant Tweezer",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:40:00Z"
+  },
+  {
+   "id": "k18-mask",
+   "store": "Amazon",
+   "brand": "K18",
+   "title": "Leave-In Molecular Repair Hair Mask",
+   "kind": "Leave-in treatment",
+   "category": "hair",
+   "tags": [],
+   "why": "A 4-minute leave-in treatment that helps repair hair damaged by bleach, color and heat.",
+   "search": "K18 Leave-In Molecular Repair Hair Mask",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:39:00Z"
+  },
+  {
+   "id": "moroccanoil",
+   "store": "Amazon",
+   "brand": "Moroccanoil",
+   "title": "Treatment",
+   "kind": "Hair oil",
+   "category": "hair",
+   "tags": [
+    "dry"
+   ],
+   "why": "The cult argan-oil treatment that tames frizz, adds shine and smells amazing.",
+   "search": "Moroccanoil Treatment Original",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:38:00Z"
+  },
+  {
+   "id": "wet-brush",
+   "store": "Amazon",
+   "brand": "Wet Brush",
+   "title": "Original Detangler Brush",
+   "kind": "Detangling brush",
+   "category": "tools",
+   "tags": [
+    "budget"
+   ],
+   "why": "Glides through wet or dry knots with far less pulling and breakage. Great for all hair types.",
+   "search": "Wet Brush Original Detangler",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:37:00Z"
+  },
+  {
+   "id": "kitsch-pillowcase",
+   "store": "Amazon",
+   "brand": "Kitsch",
+   "title": "Satin Pillowcase",
+   "kind": "Satin pillowcase",
+   "category": "hair",
+   "tags": [
+    "budget"
+   ],
+   "why": "Less friction means less frizz, fewer creases and longer-lasting blowouts. An easy upgrade.",
+   "search": "Kitsch Satin Pillowcase",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:36:00Z"
+  },
+  {
+   "id": "tree-hut-scrub",
+   "store": "Amazon",
+   "brand": "Tree Hut",
+   "title": "Shea Sugar Scrub",
+   "kind": "Body scrub",
+   "category": "body",
+   "tags": [
+    "budget",
+    "dry"
+   ],
+   "why": "A rich sugar scrub that leaves skin smooth and soft, in lots of fun scents.",
+   "search": "Tree Hut Shea Sugar Scrub",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:35:00Z"
+  },
+  {
+   "id": "fab-ultra-repair",
+   "store": "Amazon",
+   "brand": "First Aid Beauty",
+   "title": "Ultra Repair Cream",
+   "kind": "Rescue cream",
+   "category": "body",
+   "tags": [
+    "dry",
+    "sensitive"
+   ],
+   "why": "A thick, soothing cream with colloidal oatmeal for very dry, rough or irritated patches.",
+   "search": "First Aid Beauty Ultra Repair Cream",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:34:00Z"
+  },
+  {
+   "id": "eos-body-lotion",
+   "store": "Amazon",
+   "brand": "eos",
+   "title": "Shea Better Body Lotion Vanilla Cashmere",
+   "kind": "Body lotion",
+   "category": "body",
+   "tags": [
+    "budget",
+    "dry"
+   ],
+   "why": "Lightweight 24-hour body lotion with a cozy vanilla scent people keep re-buying.",
+   "search": "eos Shea Better Body Lotion Vanilla Cashmere",
+   "image": "",
+   "featured": false,
+   "added": "2026-12-16T14:33:00Z"
+  }
+ ]
 }
