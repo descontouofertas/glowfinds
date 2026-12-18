@@ -32,6 +32,8 @@ button{font:inherit;color:inherit}
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding-top:22px;padding-bottom:22px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
 .logo svg{flex:none}
+.lw{display:flex;flex-direction:column;gap:3px}
+.lw small{font-family:'Fraunces',serif;font-style:italic;font-size:16px;line-height:1;color:var(--rose);letter-spacing:.01em}
 .logo span{font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:32px;letter-spacing:-.01em;line-height:1}
 .actions{flex:1 1 300px;display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
 .search{display:flex;align-items:center;gap:8px;background:var(--paper);border:1.5px solid var(--line);border-radius:999px;padding:0 16px;height:46px;flex:0 1 320px}
@@ -153,7 +155,7 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
   <div class="wrap">
     <a class="logo" href="./" aria-label="Glow Finds home">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1c1.4 8.6 7.4 14.6 16 16-8.6 1.4-14.6 7.4-16 16-1.4-8.6-7.4-14.6-16-16C9.6 15.6 15.6 9.6 17 1z" fill="#C2475F"/></svg>
-      <span>glow finds</span>
+      <div class="lw"><span>glow finds</span><small id="sub" hidden>glow achadinhos</small></div>
     </a>
     <div class="actions">
       <label class="search">
@@ -301,7 +303,7 @@ const I18N = {
   tags:{acne:"Pele com acne",dry:"Pele seca",oily:"Pele oleosa","dark-spots":"Manchas",["anti-aging"]:"Anti-idade",sensitive:"Pele sensível",budget:"Até US$ 20"},
   go:"Ver preço na",empty:"Nenhum achado com esse filtro. Tente outro filtro ou outra busca.",count:(a,b)=>`Mostrando ${a} de ${b} achados`,err:"Não foi possível carregar os produtos agora. Tente de novo em instantes.",
   ae:(r,o)=>`Nota ${r}★${o?` com ${o} pedidos`:""} no AliExpress. Um achado barato que entrega no mundo todo.`,
-  title:"Glow Finds | Achados de beleza que valem o seu dinheiro"},
+  title:"Glow Achadinhos | Achados de beleza que valem o seu dinheiro"},
  es:{strip1:"✦ Hallazgos de belleza honestos, elegidos por gente que trabaja en belleza",strip2:"Ganamos una pequeña comisión por las compras",disc:"Transparencia",search:"Buscar: sérum, protector, labios…",
   h1:"Hallazgos de belleza que <em>valen</em> tu dinero.",heroP:"Skincare, maquillaje y cabello que de verdad recomendaríamos a una amiga, cada uno con una razón en una línea. Sin rodeos, sin rutinas de 40 pasos.",
   browse:"Ver los hallazgos",howBtn:"Cómo elegimos",aiImg:"Imagen generada por IA",featLbl:"Hallazgo de la semana",more:"Ver más",howT:"Cómo <em>elegimos</em>",
@@ -332,6 +334,7 @@ function applyLang(){
   const q = $("#q"); if (!q.dataset.en) q.dataset.en = q.placeholder; q.placeholder = t.search || q.dataset.en;
   if (!document.body.dataset.title) document.body.dataset.title = document.title; document.title = t.title || document.body.dataset.title;
   $("#lang").value = LANG;
+  $("#sub").hidden = LANG !== "pt";
 }
 function whyText(p){
   if (LANG === "en") return p.why;
