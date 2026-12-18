@@ -25,8 +25,9 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--rose);outline-offset:3px;border-radius:8px}
 
 .strip{background:var(--ink);color:var(--cream);font-size:13px}
-.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
 .strip a{color:var(--peach)}
+.langsel{background:transparent;color:var(--peach);border:1px solid #6E5A63;border-radius:6px;font:inherit;font-size:12px;padding:1px 4px;cursor:pointer}.langsel option{color:#2A1A22}
 
 header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding-top:22px;padding-bottom:22px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}
@@ -142,8 +143,9 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
 <body>
 <div class="strip">
   <div class="wrap">
-    <span>✦ Honest beauty finds, picked by people who work in beauty</span>
-    <span class="hide-m">We earn a small commission on purchases · <a href="disclosure.html">Disclosure</a></span>
+    <span data-i="strip1">✦ Honest beauty finds, picked by people who work in beauty</span>
+    <span class="hide-m"><span data-i="strip2">We earn a small commission on purchases</span> · <a href="disclosure.html" data-i="disc">Disclosure</a></span>
+    <select id="lang" aria-label="Language" class="langsel"><option value="en">EN</option><option value="fr">FR</option><option value="pt">PT</option><option value="es">ES</option></select>
   </div>
 </div>
 
@@ -168,17 +170,17 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
 <section class="hero">
   <div class="wrap">
     <div>
-      <h1>Beauty finds <em>worth</em> your money.</h1>
-      <p>Skincare, makeup and hair products we'd actually recommend to a friend, each with a one-line reason why. No fluff, no 40-step routines.</p>
+      <h1 data-ih="h1">Beauty finds <em>worth</em> your money.</h1>
+      <p data-i="heroP">Skincare, makeup and hair products we'd actually recommend to a friend, each with a one-line reason why. No fluff, no 40-step routines.</p>
       <div class="cta">
-        <a class="pill dark" href="#finds">Browse the finds</a>
-        <a class="pill" href="#how">How we pick</a>
+        <a class="pill dark" href="#finds" data-i="browse">Browse the finds</a>
+        <a class="pill" href="#how" data-i="howBtn">How we pick</a>
       </div>
     </div>
     <div class="visual">
-      <div class="portrait"><img src="hero.jpg" alt="Smiling woman with long wavy hair waving hello" width="720" height="1280"><span class="ai">AI-generated image</span></div>
+      <div class="portrait"><img src="hero.jpg" alt="Smiling woman with long wavy hair waving hello" width="720" height="1280"><span class="ai" data-i="aiImg">AI-generated image</span></div>
     <a class="feat" id="feat" href="#" target="_blank" rel="noopener sponsored" hidden>
-      <div class="ph"><img id="featImg" src="" alt=""><span class="lbl" id="featLbl">Find of the week</span></div>
+      <div class="ph"><img id="featImg" src="" alt=""><span class="lbl" id="featLbl" data-i="featLbl">Find of the week</span></div>
       <span class="brand" id="featBrand"></span>
       <h2 id="featTitle"></h2>
       <p class="why" id="featWhy"></p>
@@ -200,32 +202,32 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
 
 <main class="wrap">
   <div class="grid" id="grid" aria-live="polite"></div>
-  <div class="more"><button type="button" id="moreBtn" hidden>Show more finds</button><p id="countTxt"></p></div>
+  <div class="more"><button type="button" id="moreBtn" hidden data-i="more">Show more finds</button><p id="countTxt"></p></div>
 </main>
 
 <section class="how" id="how" aria-labelledby="howT">
   <div class="wrap">
-    <h2 id="howT">How we <em>pick</em></h2>
-    <div class="step"><i>01</i><b>Ingredients first</b><span>We look at what's inside and who it's for, not the packaging or the hype.</span></div>
-    <div class="step"><i>02</i><b>Proven by real buyers</b><span>Only products with a long track record of good reviews make the list.</span></div>
-    <div class="step"><i>03</i><b>You buy from the store</b><span>Same price, same shipping, same returns. Our links never cost you extra.</span></div>
+    <h2 id="howT" data-ih="howT">How we <em>pick</em></h2>
+    <div class="step"><i>01</i><b data-i="s1b">Ingredients first</b><span data-i="s1s">We look at what's inside and who it's for, not the packaging or the hype.</span></div>
+    <div class="step"><i>02</i><b data-i="s2b">Proven by real buyers</b><span data-i="s2s">Only products with a long track record of good reviews make the list.</span></div>
+    <div class="step"><i>03</i><b data-i="s3b">You buy from the store</b><span data-i="s3s">Same price, same shipping, same returns. Our links never cost you extra.</span></div>
   </div>
 </section>
 
 <section class="follow">
   <div class="wrap">
-    <div class="who"><figure><img src="face.jpg" alt="Smiling woman, Glow Finds visual" width="84" height="84" loading="lazy"><figcaption>AI-generated</figcaption></figure><h2>New finds every day on our socials.</h2></div>
+    <div class="who"><figure><img src="face.jpg" alt="Smiling woman, Glow Finds visual" width="84" height="84" loading="lazy"><figcaption data-i="aiCap">AI-generated</figcaption></figure><h2 data-i="followH">New finds every day on our socials.</h2></div>
     <div class="actions" style="flex:0 1 auto">
-      <a class="pill" id="igBtn2" href="#" target="_blank" rel="noopener">Follow on Instagram</a>
-      <a class="pill dark" id="ytBtn2" href="#" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="pill" id="igBtn2" href="#" target="_blank" rel="noopener" data-i="igFollow">Follow on Instagram</a>
+      <a class="pill dark" id="ytBtn2" href="#" target="_blank" rel="noopener" data-i="ytSub">Subscribe on YouTube</a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <p>Glow Finds contains affiliate links: if you buy through them, we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on the store's site and can change. This site does not give medical advice; patch-test new products and check with a dermatologist for skin conditions. © <span id="yr"></span> Glow Finds</p>
-    <nav aria-label="Site"><a href="disclosure.html">Affiliate disclosure</a><a href="privacy.html">Privacy</a></nav>
+    <p><span data-i="foot">Glow Finds contains affiliate links: if you buy through them, we may earn a commission at no extra cost to you. As an Amazon Associate we earn from qualifying purchases. Prices and availability are shown on the store's site and can change. This site does not give medical advice; patch-test new products and check with a dermatologist for skin conditions.</span> © <span id="yr"></span> Glow Finds</p>
+    <nav aria-label="Site"><a href="disclosure.html" data-i="discL">Affiliate disclosure</a><a href="privacy.html" data-i="priv">Privacy</a></nav>
   </div>
 </footer>
 
@@ -252,8 +254,8 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safe = u => /^https:\/\//i.test(u || "") ? u : "#";
 const safeImg = u => /^https:\/\//i.test(u || "") || /^[a-z0-9][a-z0-9._-]*\.(jpg|jpeg|png|webp)$/i.test(u || "") ? u : "";
-const catName = id => (CATS.find(c => c.id === id) || {name:id}).name;
-const tagName = id => (CONCERNS.find(c => c.id === id) || {name:id}).name;
+const catName = id => ((L().cats||{})[id]) || (CATS.find(c => c.id === id) || {name:id}).name;
+const tagName = id => ((L().tags||{})[id]) || (CONCERNS.find(c => c.id === id) || {name:id}).name;
 
 // Builds the store link. Amazon products use the ASIN + the Associates tag from products.json.
 // Visitor country, guessed from the device's time zone and language (no tracking, no IP lookup).
@@ -270,6 +272,73 @@ const COUNTRY = (() => {
     const m = lang.match(/-([A-Z]{2})$/i); return m ? m[1].toUpperCase() : "US";
   } catch(e){ return "US"; }
 })();
+// ===== Languages =====
+const I18N = {
+ fr:{strip1:"✦ Des trouvailles beauté honnêtes, choisies par des pros de la beauté",strip2:"Nous touchons une petite commission sur les achats",disc:"Transparence",search:"Rechercher : sérum, solaire, lèvres…",
+  h1:"Des trouvailles beauté <em>qui valent</em> votre argent.",heroP:"Soins, maquillage et cheveux qu'on recommanderait vraiment à une amie, chacun avec une raison en une ligne. Pas de blabla, pas de routine en 40 étapes.",
+  browse:"Voir les trouvailles",howBtn:"Comment on choisit",aiImg:"Image générée par IA",featLbl:"Coup de cœur",more:"Voir plus",howT:"Comment on <em>choisit</em>",
+  s1b:"Les ingrédients d'abord",s1s:"On regarde ce qu'il y a dedans et pour qui c'est fait, pas l'emballage ni le buzz.",
+  s2b:"Validé par de vrais acheteurs",s2s:"Seuls les produits avec beaucoup de bons avis depuis longtemps sont retenus.",
+  s3b:"Vous achetez sur la boutique",s3s:"Même prix, même livraison, mêmes retours. Nos liens ne vous coûtent rien de plus.",
+  aiCap:"Généré par IA",followH:"De nouvelles trouvailles chaque jour sur nos réseaux.",igFollow:"Suivre sur Instagram",ytSub:"S'abonner sur YouTube",
+  foot:"Glow Finds contient des liens affiliés : si vous achetez via ces liens, nous pouvons toucher une commission sans surcoût pour vous. En tant que Partenaire Amazon, nous réalisons un bénéfice sur les achats remplissant les conditions requises. Prix et disponibilité sont indiqués sur le site de la boutique et peuvent changer. Ce site ne donne pas d'avis médical ; testez les nouveaux produits et consultez un dermatologue pour toute affection de la peau.",
+  discL:"Liens affiliés",priv:"Confidentialité",
+  cats:{all:"Tout",skincare:"Soins",makeup:"Maquillage",hair:"Cheveux",body:"Corps",tools:"Accessoires"},
+  tags:{acne:"Peau à imperfections",dry:"Peau sèche",oily:"Peau grasse","dark-spots":"Taches",["anti-aging"]:"Anti-âge",sensitive:"Peau sensible",budget:"Moins de 20 $"},
+  go:"Voir le prix sur",empty:"Aucune trouvaille ne correspond. Essayez un autre filtre ou une autre recherche.",count:(a,b)=>`${a} sur ${b} trouvailles affichées`,err:"Impossible de charger les produits pour le moment. Réessayez dans un instant.",
+  ae:(r,o)=>`Noté ${r}★${o?` sur ${o} commandes`:""} sur AliExpress. Une trouvaille petit prix, livrée partout dans le monde.`,
+  title:"Glow Finds | Les trouvailles beauté qui valent votre argent"},
+ pt:{strip1:"✦ Achados de beleza honestos, escolhidos por quem trabalha com beleza",strip2:"Ganhamos uma pequena comissão nas compras",disc:"Transparência",search:"Buscar: sérum, protetor, lábios…",
+  h1:"Achados de beleza que <em>valem</em> o seu dinheiro.",heroP:"Skincare, maquiagem e cabelo que a gente indicaria de verdade para uma amiga, cada um com um motivo em uma linha. Sem enrolação, sem rotina de 40 passos.",
+  browse:"Ver os achados",howBtn:"Como escolhemos",aiImg:"Imagem gerada por IA",featLbl:"Achado da semana",more:"Ver mais achados",howT:"Como <em>escolhemos</em>",
+  s1b:"Ingredientes primeiro",s1s:"Olhamos o que tem dentro e para quem é, não a embalagem nem o hype.",
+  s2b:"Aprovado por quem comprou",s2s:"Só entram produtos com muitas avaliações boas há bastante tempo.",
+  s3b:"Você compra na loja",s3s:"Mesmo preço, mesma entrega, mesmas trocas. Nossos links não custam nada a mais.",
+  aiCap:"Gerado por IA",followH:"Achados novos todo dia nas nossas redes.",igFollow:"Seguir no Instagram",ytSub:"Inscrever-se no YouTube",
+  foot:"O Glow Finds contém links de afiliados: se você comprar por eles, podemos ganhar uma comissão sem custo extra para você. Como Associado da Amazon, recebemos por compras qualificadas. Preços e disponibilidade aparecem no site da loja e podem mudar. Este site não dá orientação médica; teste produtos novos e procure um dermatologista em caso de problemas de pele.",
+  discL:"Divulgação de afiliados",priv:"Privacidade",
+  cats:{all:"Tudo",skincare:"Skincare",makeup:"Maquiagem",hair:"Cabelo",body:"Corpo",tools:"Acessórios"},
+  tags:{acne:"Pele com acne",dry:"Pele seca",oily:"Pele oleosa","dark-spots":"Manchas",["anti-aging"]:"Anti-idade",sensitive:"Pele sensível",budget:"Até US$ 20"},
+  go:"Ver preço na",empty:"Nenhum achado com esse filtro. Tente outro filtro ou outra busca.",count:(a,b)=>`Mostrando ${a} de ${b} achados`,err:"Não foi possível carregar os produtos agora. Tente de novo em instantes.",
+  ae:(r,o)=>`Nota ${r}★${o?` com ${o} pedidos`:""} no AliExpress. Um achado barato que entrega no mundo todo.`,
+  title:"Glow Finds | Achados de beleza que valem o seu dinheiro"},
+ es:{strip1:"✦ Hallazgos de belleza honestos, elegidos por gente que trabaja en belleza",strip2:"Ganamos una pequeña comisión por las compras",disc:"Transparencia",search:"Buscar: sérum, protector, labios…",
+  h1:"Hallazgos de belleza que <em>valen</em> tu dinero.",heroP:"Skincare, maquillaje y cabello que de verdad recomendaríamos a una amiga, cada uno con una razón en una línea. Sin rodeos, sin rutinas de 40 pasos.",
+  browse:"Ver los hallazgos",howBtn:"Cómo elegimos",aiImg:"Imagen generada por IA",featLbl:"Hallazgo de la semana",more:"Ver más",howT:"Cómo <em>elegimos</em>",
+  s1b:"Primero los ingredientes",s1s:"Miramos qué lleva y para quién es, no el envase ni el hype.",
+  s2b:"Probado por compradores reales",s2s:"Solo entran productos con muchas buenas reseñas desde hace tiempo.",
+  s3b:"Compras en la tienda",s3s:"Mismo precio, mismo envío, mismas devoluciones. Nuestros enlaces no te cuestan nada extra.",
+  aiCap:"Generado por IA",followH:"Hallazgos nuevos cada día en nuestras redes.",igFollow:"Seguir en Instagram",ytSub:"Suscribirse en YouTube",
+  foot:"Glow Finds contiene enlaces de afiliados: si compras a través de ellos, podemos recibir una comisión sin coste extra para ti. Como Afiliado de Amazon, obtenemos ingresos por las compras adscritas que cumplen los requisitos aplicables. Precios y disponibilidad se muestran en la tienda y pueden cambiar. Este sitio no da consejo médico; prueba los productos nuevos y consulta a un dermatólogo si tienes problemas de piel.",
+  discL:"Divulgación de afiliados",priv:"Privacidad",
+  cats:{all:"Todo",skincare:"Skincare",makeup:"Maquillaje",hair:"Cabello",body:"Cuerpo",tools:"Accesorios"},
+  tags:{acne:"Piel con acné",dry:"Piel seca",oily:"Piel grasa","dark-spots":"Manchas",["anti-aging"]:"Antiedad",sensitive:"Piel sensible",budget:"Menos de 20 $"},
+  go:"Ver precio en",empty:"Ningún hallazgo coincide. Prueba otro filtro u otra búsqueda.",count:(a,b)=>`Mostrando ${a} de ${b} hallazgos`,err:"No se pudieron cargar los productos. Inténtalo de nuevo en un momento.",
+  ae:(r,o)=>`Valoración ${r}★${o?` con ${o} pedidos`:""} en AliExpress. Un hallazgo barato con envío a todo el mundo.`,
+  title:"Glow Finds | Hallazgos de belleza que valen tu dinero"}
+};
+let LANG = (() => {
+  try { const s = localStorage.getItem("gf_lang"); if (s && (s === "en" || I18N[s])) return s; } catch(e){}
+  const l = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").slice(0,2).toLowerCase();
+  if (I18N[l] || l === "en") return l;
+  return ({GF:"fr",FR:"fr",BR:"pt",ES:"es",MX:"es",AR:"es",CO:"es",CL:"es",PE:"es"})[COUNTRY] || "en";
+})();
+const L = () => I18N[LANG] || {};
+function applyLang(){
+  const t = L();
+  document.documentElement.lang = LANG;
+  document.querySelectorAll("[data-i]").forEach(e => { if (!e.dataset.en) e.dataset.en = e.textContent; e.textContent = t[e.dataset.i] || e.dataset.en; });
+  document.querySelectorAll("[data-ih]").forEach(e => { if (!e.dataset.en) e.dataset.en = e.innerHTML; e.innerHTML = t[e.dataset.ih] || e.dataset.en; });
+  const q = $("#q"); if (!q.dataset.en) q.dataset.en = q.placeholder; q.placeholder = t.search || q.dataset.en;
+  if (!document.body.dataset.title) document.body.dataset.title = document.title; document.title = t.title || document.body.dataset.title;
+  $("#lang").value = LANG;
+}
+function whyText(p){
+  if (LANG === "en") return p.why;
+  if (p.why_i18n && p.why_i18n[LANG]) return p.why_i18n[LANG];
+  const m = /^([\d.]+)★ rating(?: from ([\d,]+\+?) orders)? on AliExpress\./.exec(p.why || "");
+  return m && L().ae ? L().ae(m[1], m[2]) : p.why;
+}
 // Which Amazon store serves each country. Guiana and other French overseas areas use amazon.fr.
 const AMZ = {US:"com", GF:"fr", FR:"fr", BR:"com.br", GB:"co.uk", DE:"de", CA:"ca", ES:"es", IT:"it", MX:"com.mx"};
 function amazonStore(){
@@ -278,6 +347,7 @@ function amazonStore(){
   const t = (tld === "com" ? (tags.com || data.amazon_tag) : tags[tld]) || "";
   return t ? {tld, tag:t} : {tld:"com", tag:(tags.com || data.amazon_tag || "")};
 }
+// Amazon products are shown only where the visitor has a local Amazon store with our tag (US, France + overseas, Brazil).
 const LOCAL_AMAZON = () => amazonStore().tld !== "com" || COUNTRY === "US";
 
 function link(p){
@@ -296,7 +366,7 @@ function link(p){
   }
   return safe(p.url);
 }
-const goText = p => "Check price on " + esc(p.store || "Amazon") + ' <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>';
+const goText = p => (L().go || "Check price on") + " " + esc(p.store || "Amazon") + ' <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg>';
 const dataAttrs = (p, where) => `data-id="${esc(p.id)}" data-store="${esc(p.store||"Amazon")}" data-cat="${esc(p.category)}" data-where="${where}"`;
 
 const SPARK = '<svg width="26" height="26" viewBox="0 0 34 34" aria-hidden="true"><path d="M17 1c1.4 8.6 7.4 14.6 16 16-8.6 1.4-14.6 7.4-16 16-1.4-8.6-7.4-14.6-16-16C9.6 15.6 15.6 9.6 17 1z" fill="#C2475F"/></svg>';
@@ -310,7 +380,7 @@ function card(p){
     <div class="info">
       <span class="brand">${esc(p.brand)}</span>
       <h3>${esc(p.title)}</h3>
-      <p class="why">${esc(p.why)}</p>
+      <p class="why">${esc(whyText(p))}</p>
       ${tags ? `<div class="tags">${tags}</div>` : ""}
       <span class="go">${goText(p)}</span>
     </div></a>`;
@@ -326,7 +396,7 @@ function featured(){
   if (p.image){ $("#featImg").hidden = false; $("#featImg").src = safeImg(p.image); $("#featImg").alt = p.brand + " " + p.title; }
   else { $("#featImg").hidden = true; ph.insertAdjacentHTML("afterbegin", tile(p)); }
   $("#featBrand").textContent = p.brand; $("#featTitle").textContent = p.title;
-  $("#featWhy").textContent = p.why; $("#featGo").innerHTML = goText(p);
+  $("#featWhy").textContent = whyText(p); $("#featGo").innerHTML = goText(p);
 }
 
 function list(){
@@ -335,22 +405,22 @@ function list(){
     (cat === "all" || p.category === cat) &&
     (store === "all" || (p.store||"Amazon") === store) &&
     (!tag || (p.tags||[]).includes(tag)) &&
-    (!q || [p.brand, p.title, p.why, ...(p.tags||[])].join(" ").toLowerCase().includes(q)));
+    (!q || [p.brand, p.title, p.why, whyText(p), ...(p.tags||[])].join(" ").toLowerCase().includes(q)));
 }
 function render(){
   const l = list();
-  $("#grid").innerHTML = l.length ? l.slice(0, shown).map(card).join("") : `<div class="empty">No finds match that yet. Try another filter or search.</div>`;
+  $("#grid").innerHTML = l.length ? l.slice(0, shown).map(card).join("") : `<div class="empty">${esc(L().empty || "No finds match that yet. Try another filter or search.")}</div>`;
   $("#moreBtn").hidden = l.length <= shown;
-  $("#countTxt").textContent = l.length ? `Showing ${Math.min(shown, l.length)} of ${l.length} finds` : "";
+  $("#countTxt").textContent = l.length ? (L().count ? L().count(Math.min(shown, l.length), l.length) : `Showing ${Math.min(shown, l.length)} of ${l.length} finds`) : "";
 }
 const reset = () => { shown = PAGE; };
 function chips(){
   $("#cats").innerHTML = CATS.map(c => {
     const n = c.id === "all" ? all.length : all.filter(p => p.category === c.id).length;
-    return (c.id === "all" || n) ? `<button class="chip" type="button" data-c="${c.id}" aria-pressed="${c.id===cat}">${c.name}<small>${n}</small></button>` : "";
+    return (c.id === "all" || n) ? `<button class="chip" type="button" data-c="${c.id}" aria-pressed="${c.id===cat}">${catName(c.id)}<small>${n}</small></button>` : "";
   }).join("");
   $("#concerns").innerHTML = CONCERNS.filter(c => all.some(p => (p.tags||[]).includes(c.id)))
-    .map(c => `<button class="chip" type="button" data-t="${c.id}" aria-pressed="${c.id===tag}">${c.name}</button>`).join("");
+    .map(c => `<button class="chip" type="button" data-t="${c.id}" aria-pressed="${c.id===tag}">${tagName(c.id)}</button>`).join("");
   const stores = [...new Set(all.map(p => p.store || "Amazon"))];
   $("#stores").innerHTML = stores.length > 1 ? stores.map(st => `<button class="chip" type="button" data-s="${esc(st)}" aria-pressed="${st===store}">${esc(st)}</button>`).join("") : "";
   $("#cats").querySelectorAll(".chip").forEach(b => b.onclick = () => { cat = b.dataset.c; reset(); chips(); render(); });
@@ -360,6 +430,8 @@ function chips(){
 
 async function init(){
   $("#yr").textContent = new Date().getFullYear();
+  applyLang();
+  $("#lang").onchange = e => { LANG = e.target.value; try { localStorage.setItem("gf_lang", LANG); } catch(_){} applyLang(); if (all.length){ featured(); chips(); render(); } };
   ["#igBtn","#igBtn2"].forEach(s => $(s).href = CONFIG.instagram);
   ["#ytBtn","#ytBtn2"].forEach(s => $(s).href = CONFIG.youtube);
   try {
@@ -370,9 +442,9 @@ async function init(){
     }
     const amzFirst = LOCAL_AMAZON();
     const w = p => ((p.store||"Amazon")==="Amazon") === amzFirst ? 0 : 1;
-    all = (data.products || []).filter(p => !p.hidden).sort((a,b) => w(a) - w(b) || (b.rank||0) - (a.rank||0) || new Date(b.added) - new Date(a.added));
+    all = (data.products || []).filter(p => !p.hidden && (amzFirst || (p.store||"Amazon") !== "Amazon")).sort((a,b) => w(a) - w(b) || (b.rank||0) - (a.rank||0) || new Date(b.added) - new Date(a.added));
   } catch(e){
-    $("#grid").innerHTML = `<div class="empty">We couldn't load the finds right now. Please try again in a moment.</div>`;
+    $("#grid").innerHTML = `<div class="empty">${esc(L().err || "We couldn't load the finds right now. Please try again in a moment.")}</div>`;
     return;
   }
   featured(); chips(); render();

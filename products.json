@@ -20,7 +20,12 @@
    "image": "p-cosrx-snail.jpg",
    "featured": true,
    "added": "2026-12-16T12:00:00Z",
-   "asin": "B00PBX3L7K"
+   "asin": "B00PBX3L7K",
+   "why_i18n": {
+    "fr": "Une essence légère à la bave d'escargot qui hydrate et apaise. Le classique de la K-beauty qui a lancé mille routines.",
+    "pt": "Uma essência leve de mucina de caracol que hidrata e acalma. O clássico do K-beauty que inspirou mil rotinas.",
+    "es": "Una esencia ligera de baba de caracol que hidrata y calma. El clásico del K-beauty que inspiró mil rutinas."
+   }
   },
   {
    "id": "cerave-cleanser",
@@ -39,7 +44,12 @@
    "image": "p-cerave-cleanser.jpg",
    "featured": false,
    "added": "2026-12-16T11:59:00Z",
-   "asin": "B0DHHCF6S9"
+   "asin": "B0DHHCF6S9",
+   "why_i18n": {
+    "fr": "Nettoyant non moussant aux céramides et à l'acide hyaluronique. Nettoie sans cette sensation de peau qui tire.",
+    "pt": "Limpador sem espuma com ceramidas e ácido hialurônico. Limpa sem aquela sensação de pele repuxando.",
+    "es": "Limpiador sin espuma con ceramidas y ácido hialurónico. Limpia sin esa sensación de piel tirante."
+   }
   },
   {
    "id": "pc-bha",
@@ -57,7 +67,12 @@
    "image": "p-pc-bha.jpg",
    "featured": false,
    "added": "2026-12-16T11:58:00Z",
-   "asin": "B00949CTQQ"
+   "asin": "B00949CTQQ",
+   "why_i18n": {
+    "fr": "De l'acide salicylique qui agit dans le pore pour le désobstruer et lisser le grain de peau, sans gommage.",
+    "pt": "Ácido salicílico que age dentro do poro para desobstruir e suavizar a textura, sem esfoliação física.",
+    "es": "Ácido salicílico que actúa dentro del poro para destaparlo y suavizar la textura, sin exfoliar."
+   }
   },
   {
    "id": "lrp-anthelios",
@@ -76,7 +91,12 @@
    "image": "p-lrp-anthelios.jpg",
    "featured": false,
    "added": "2026-12-16T11:57:00Z",
-   "asin": "B002CML1VG"
+   "asin": "B002CML1VG",
+   "why_i18n": {
+    "fr": "SPF 60 large spectre que les peaux sensibles tolèrent généralement bien. Le SPF quotidien est le meilleur geste anti-âge.",
+    "pt": "FPS 60 de amplo espectro que peles sensíveis costumam tolerar bem. Protetor diário é o melhor anti-idade que existe.",
+    "es": "SPF 60 de amplio espectro que las pieles sensibles suelen tolerar bien. El protector diario es el mejor antiedad."
+   }
   },
   {
    "id": "boj-sun",
@@ -94,7 +114,12 @@
    "search": "Beauty of Joseon Relief Sun Rice Probiotics SPF 50",
    "image": "p-boj-sun.jpg",
    "featured": false,
-   "added": "2026-12-16T11:56:00Z"
+   "added": "2026-12-16T11:56:00Z",
+   "why_i18n": {
+    "fr": "Se pose comme une crème légère, sans traces blanches. La crème solaire qu'on finit vraiment.",
+    "pt": "Parece um hidratante leve e não deixa a pele branca. O protetor que a gente realmente termina.",
+    "es": "Se siente como una crema ligera y no deja rastro blanco. El protector que de verdad terminas."
+   }
   },
   {
    "id": "anua-toner",
@@ -113,7 +138,12 @@
    "image": "p-anua-toner.jpg",
    "featured": false,
    "added": "2026-12-16T11:55:00Z",
-   "asin": "B08CMS8P67"
+   "asin": "B08CMS8P67",
+   "why_i18n": {
+    "fr": "Une lotion douce et aqueuse à l'extrait de houttuynia pour calmer les peaux sujettes aux rougeurs et vite irritées.",
+    "pt": "Um tônico suave e aquoso com extrato de heartleaf para acalmar peles com vermelhidão e que irritam fácil.",
+    "es": "Un tónico suave y acuoso con extracto de heartleaf para calmar pieles con rojeces que se irritan fácilmente."
+   }
   },
   {
    "id": "ordinary-niacinamide",
@@ -131,7 +161,12 @@
    "search": "The Ordinary Niacinamide 10% + Zinc 1%",
    "image": "p-ordinary-niacinamide.jpg",
    "featured": false,
-   "added": "2026-12-16T11:54:00Z"
+   "added": "2026-12-16T11:54:00Z",
+   "why_i18n": {
+    "fr": "Un sérum petit prix qui cible les pores dilatés, l'excès de sébum et les imperfections.",
+    "pt": "Um sérum barato que trata poros dilatados, oleosidade e espinhas.",
+    "es": "Un sérum económico para poros dilatados, exceso de grasa e imperfecciones."
+   }
   },
   {
    "id": "laneige-lip",
@@ -149,7 +184,12 @@
    "image": "p-laneige-lip.jpg",
    "featured": false,
    "added": "2026-12-16T11:53:00Z",
-   "asin": "B072BHZ41J"
+   "asin": "B072BHZ41J",
+   "why_i18n": {
+    "fr": "Appliquez-le avant de dormir et réveillez-vous avec des lèvres douces et lisses. Le masque culte, à juste titre.",
+    "pt": "Aplique antes de dormir e acorde com lábios macios e lisos. A máscara labial cult, com razão.",
+    "es": "Aplícalo antes de dormir y despierta con labios suaves y lisos. La mascarilla de culto, con razón."
+   }
   },
   {
    "id": "cerave-cream",
@@ -168,7 +208,12 @@
    "image": "p-cerave-cream.jpg",
    "featured": false,
    "added": "2026-12-16T11:52:00Z",
-   "asin": "B0FH7FPFPB"
+   "asin": "B0FH7FPFPB",
+   "why_i18n": {
+    "fr": "Crème riche sans parfum aux céramides pour peau sèche, du visage aux coudes. La recharge remplit votre pot pour moins cher.",
+    "pt": "Creme rico sem perfume com ceramidas para pele seca, do rosto aos cotovelos. O refil enche seu pote por menos.",
+    "es": "Crema rica sin perfume con ceramidas para piel seca, de la cara a los codos. La recarga rellena tu tarro por menos."
+   }
   },
   {
    "id": "sdj-bumbum",
@@ -184,7 +229,12 @@
    "search": "NatureWell Firming Cheeky Cream Brazilian Nut Oil",
    "image": "p-sdj-bumbum.jpg",
    "featured": false,
-   "added": "2026-12-16T11:51:00Z"
+   "added": "2026-12-16T11:51:00Z",
+   "why_i18n": {
+    "fr": "La version petit prix de la célèbre crème brésilienne : beurre de cupuaçu, guarana et un parfum chaud caramel-noisette, en grand pot.",
+    "pt": "A versão econômica do famoso creme brasileiro: manteiga de cupuaçu, guaraná e um cheirinho quente de caramelo e castanha, em pote grande.",
+    "es": "La versión económica de la famosa crema brasileña: manteca de cupuaçu, guaraná y un aroma cálido a caramelo y nuez, en tarro grande."
+   }
   },
   {
    "id": "elf-halo",
@@ -200,7 +250,12 @@
    "search": "e.l.f. Halo Glow Liquid Filter",
    "image": "p-elf-halo.jpg",
    "featured": false,
-   "added": "2026-12-16T11:50:00Z"
+   "added": "2026-12-16T11:50:00Z",
+   "why_i18n": {
+    "fr": "Seul, sous le fond de teint ou mélangé, pour un éclat flouté qui vient de l'intérieur.",
+    "pt": "Use sozinho, sob a base ou misturado para um glow suave que parece vir de dentro.",
+    "es": "Úsalo solo, bajo la base o mezclado para un brillo suave que parece venir de dentro."
+   }
   },
   {
    "id": "maybelline-skyhigh",
@@ -216,7 +271,12 @@
    "search": "Maybelline Lash Sensational Sky High Mascara",
    "image": "p-maybelline-skyhigh.jpg",
    "featured": false,
-   "added": "2026-12-16T11:49:00Z"
+   "added": "2026-12-16T11:49:00Z",
+   "why_i18n": {
+    "fr": "Brosse flexible qui atteint chaque cil pour des cils longs et séparés, sans paquets.",
+    "pt": "Escova flexível que alcança cada cílio: cílios longos e separados, sem grumos.",
+    "es": "Cepillo flexible que llega a cada pestaña: pestañas largas y separadas, sin grumos."
+   }
   },
   {
    "id": "olaplex-3",
@@ -230,7 +290,12 @@
    "search": "Olaplex No. 3 Plus Complete Repair Treatment",
    "image": "p-olaplex-3.jpg",
    "featured": false,
-   "added": "2026-12-16T11:48:00Z"
+   "added": "2026-12-16T11:48:00Z",
+   "why_i18n": {
+    "fr": "Soin avant-shampoing à faire chez soi pour les cheveux décolorés, colorés ou très chauffés.",
+    "pt": "Tratamento pré-shampoo para fazer em casa, para cabelos descoloridos, tingidos ou muito expostos ao calor.",
+    "es": "Tratamiento pre-champú en casa para cabello decolorado, teñido o muy expuesto al calor."
+   }
   },
   {
    "id": "mielle-rosemary",
@@ -246,7 +311,12 @@
    "search": "Mielle Rosemary Mint Scalp Hair Strengthening Oil",
    "image": "p-mielle-rosemary.jpg",
    "featured": false,
-   "added": "2026-12-16T11:47:00Z"
+   "added": "2026-12-16T11:47:00Z",
+   "why_i18n": {
+    "fr": "Huile au romarin pour masser le cuir chevelu et nourrir les pointes sèches. Un favori viral facile à tester.",
+    "pt": "Óleo de alecrim para massagear o couro cabeludo e as pontas secas. Um queridinho viral fácil de testar.",
+    "es": "Aceite de romero para masajear el cuero cabelludo y las puntas secas. Un favorito viral fácil de probar."
+   }
   },
   {
    "id": "revlon-onestep",
@@ -260,7 +330,12 @@
    "search": "Revlon One-Step Volumizer Hair Dryer Brush",
    "image": "p-revlon-onestep.jpg",
    "featured": false,
-   "added": "2026-12-16T11:46:00Z"
+   "added": "2026-12-16T11:46:00Z",
+   "why_i18n": {
+    "fr": "Sèche et donne du volume en un geste, pour un brushing de salon à la maison sans brosse ronde.",
+    "pt": "Seca e dá volume de uma vez: escova de salão em casa, sem escova redonda.",
+    "es": "Seca y da volumen a la vez: un brushing de salón en casa, sin cepillo redondo."
+   }
   },
   {
    "id": "medicube-zero-pore",
@@ -278,7 +353,12 @@
    "search": "medicube Zero Pore Pad 2.0",
    "image": "p-medicube-zero-pore.jpg",
    "featured": false,
-   "added": "2026-12-16T15:00:00Z"
+   "added": "2026-12-16T15:00:00Z",
+   "why_i18n": {
+    "fr": "Cotons texturés aux acides doux qui aident à affiner les pores et lisser la peau. Un hit K-beauty de TikTok.",
+    "pt": "Discos texturizados com ácidos suaves que ajudam nos poros e na pele áspera. Sucesso K-beauty do TikTok.",
+    "es": "Discos texturizados con ácidos suaves que ayudan con los poros y la piel áspera. Un éxito K-beauty de TikTok."
+   }
   },
   {
    "id": "anua-cleansing-oil",
@@ -296,7 +376,12 @@
    "search": "SKIN1004 Madagascar Centella Light Cleansing Oil",
    "image": "p-skin1004-oil.jpg",
    "featured": false,
-   "added": "2026-12-16T14:59:00Z"
+   "added": "2026-12-16T14:59:00Z",
+   "why_i18n": {
+    "fr": "Une huile démaquillante légère qui fait fondre maquillage et crème solaire, puis se rince sans film gras. Douce pour les peaux sensibles.",
+    "pt": "Um óleo de limpeza leve que derrete maquiagem e protetor e sai sem deixar película oleosa. Suave para pele sensível.",
+    "es": "Un aceite limpiador ligero que derrite maquillaje y protector y se aclara sin dejar película grasa. Suave para piel sensible."
+   }
   },
   {
    "id": "skin1004-centella",
@@ -314,7 +399,12 @@
    "search": "SKIN1004 Madagascar Centella Teca Ampoule",
    "image": "p-skin1004-ampoule.jpg",
    "featured": false,
-   "added": "2026-12-16T14:58:00Z"
+   "added": "2026-12-16T14:58:00Z",
+   "why_i18n": {
+    "fr": "Une ampoule concentrée en centella qui calme rougeurs et peau stressée, sans lourdeur.",
+    "pt": "Uma ampola concentrada de centella que acalma vermelhidão e pele estressada, sem pesar.",
+    "es": "Una ampolla concentrada de centella que calma rojeces y piel estresada, sin sensación pesada."
+   }
   },
   {
    "id": "torriden-serum",
@@ -332,7 +422,12 @@
    "search": "Torriden DIVE-IN Low Molecular Hyaluronic Acid Serum",
    "image": "p-torriden-serum.jpg",
    "featured": false,
-   "added": "2026-12-16T14:57:00Z"
+   "added": "2026-12-16T14:57:00Z",
+   "why_i18n": {
+    "fr": "Sérum repulpant à l'acide hyaluronique qui se superpose à tout. Les peaux déshydratées l'adorent.",
+    "pt": "Sérum de ácido hialurônico que dá viço e combina com tudo. Pele desidratada absorve na hora.",
+    "es": "Sérum de ácido hialurónico que rellena y combina con todo. La piel deshidratada lo absorbe al momento."
+   }
   },
   {
    "id": "roundlab-birch-sun",
@@ -349,7 +444,12 @@
    "search": "Round Lab Birch Juice Moisturizing Sunscreen",
    "image": "p-roundlab-birch-sun.jpg",
    "featured": false,
-   "added": "2026-12-16T14:56:00Z"
+   "added": "2026-12-16T14:56:00Z",
+   "why_i18n": {
+    "fr": "Une crème solaire coréenne hydratante et lumineuse, sans traces blanches. On dirait un soin, pas un SPF.",
+    "pt": "Um protetor coreano hidratante e com glow, sem deixar branco. Parece skincare, não protetor.",
+    "es": "Un protector coreano hidratante y luminoso, sin rastro blanco. Parece skincare, no protector."
+   }
   },
   {
    "id": "lrp-double-repair",
@@ -367,7 +467,12 @@
    "search": "La Roche-Posay Toleriane Double Repair Face Moisturizer",
    "image": "p-lrp-double-repair.jpg",
    "featured": false,
-   "added": "2026-12-16T14:55:00Z"
+   "added": "2026-12-16T14:55:00Z",
+   "why_i18n": {
+    "fr": "Une crème simple sans parfum aux céramides et niacinamide, qui convient à la plupart des peaux.",
+    "pt": "Um hidratante simples sem perfume com ceramidas e niacinamida que combina com quase todo tipo de pele.",
+    "es": "Una crema sencilla sin perfume con ceramidas y niacinamida que va bien con casi todo tipo de piel."
+   }
   },
   {
    "id": "neutrogena-hydroboost",
@@ -384,7 +489,12 @@
    "search": "Neutrogena Hydro Boost Gel Cream",
    "image": "p-neutrogena-hydroboost.jpg",
    "featured": false,
-   "added": "2026-12-16T14:54:00Z"
+   "added": "2026-12-16T14:54:00Z",
+   "why_i18n": {
+    "fr": "Version plus riche du gel-crème culte à l'acide hyaluronique. Hydratation intense qui pénètre vite, idéale peau normale à sèche.",
+    "pt": "Versão mais rica do gel hidratante cult com ácido hialurônico. Hidratação profunda que absorve rápido, ótima para pele normal a seca.",
+    "es": "Versión más rica del gel hidratante de culto con ácido hialurónico. Hidratación profunda que se absorbe rápido, ideal para piel normal a seca."
+   }
   },
   {
    "id": "bioderma-micellar",
@@ -401,7 +511,12 @@
    "search": "Bioderma Sensibio H2O Micellar Water",
    "image": "p-bioderma-micellar.jpg",
    "featured": false,
-   "added": "2026-12-16T14:53:00Z"
+   "added": "2026-12-16T14:53:00Z",
+   "why_i18n": {
+    "fr": "L'eau micellaire démaquillante originale. Sans rinçage, sans picotements, très douce.",
+    "pt": "A água micelar demaquilante original. Sem enxágue, não arde, muito suave.",
+    "es": "El agua micelar desmaquillante original. Sin aclarado, no pica, muy suave."
+   }
   },
   {
    "id": "truskin-vitc",
@@ -419,7 +534,12 @@
    "search": "TruSkin Vitamin C Serum for Face",
    "image": "p-truskin-vitc.jpg",
    "featured": false,
-   "added": "2026-12-16T14:51:00Z"
+   "added": "2026-12-16T14:51:00Z",
+   "why_i18n": {
+    "fr": "Un sérum vitamine C best-seller pour un teint plus lumineux et unifié, à petit prix.",
+    "pt": "Um sérum de vitamina C campeão de vendas para uma pele mais iluminada e uniforme, a preço camarada.",
+    "es": "Un sérum de vitamina C superventas para un tono más luminoso y uniforme, a buen precio."
+   }
   },
   {
    "id": "biodance-mask",
@@ -437,7 +557,12 @@
    "search": "Biodance Bio-Collagen Real Deep Mask",
    "image": "p-biodance-mask.jpg",
    "featured": false,
-   "added": "2026-12-16T14:49:00Z"
+   "added": "2026-12-16T14:49:00Z",
+   "why_i18n": {
+    "fr": "Le masque de nuit viral qui devient transparent en pénétrant. Réveil avec une peau rebondie et glossy.",
+    "pt": "A máscara noturna viral que fica transparente ao absorver. Você acorda com a pele firme e efeito glass skin.",
+    "es": "La mascarilla de noche viral que se vuelve transparente al absorberse. Despiertas con la piel jugosa y efecto cristal."
+   }
   },
   {
    "id": "aquaphor-lip",
@@ -454,7 +579,12 @@
    "search": "Aquaphor Lip Repair Stick 2 pack",
    "image": "p-aquaphor-lip.jpg",
    "featured": false,
-   "added": "2026-12-16T14:48:00Z"
+   "added": "2026-12-16T14:48:00Z",
+   "why_i18n": {
+    "fr": "Un baume simple et sans parfum qui répare vraiment les lèvres gercées. Un dans chaque sac.",
+    "pt": "Um bálsamo simples e sem perfume que realmente resolve lábios rachados. Tenha um em cada bolsa.",
+    "es": "Un bálsamo sencillo y sin perfume que de verdad arregla los labios agrietados. Ten uno en cada bolso."
+   }
   },
   {
    "id": "maybelline-age-rewind",
@@ -470,7 +600,12 @@
    "search": "Maybelline Instant Age Rewind Eraser Concealer",
    "image": "p-maybelline-age-rewind.jpg",
    "featured": false,
-   "added": "2026-12-16T14:47:00Z"
+   "added": "2026-12-16T14:47:00Z",
+   "why_i18n": {
+    "fr": "L'anticernes à embout éponge qui illumine le contour des yeux et couvre les imperfections. Un classique de pharmacie.",
+    "pt": "O corretivo com ponta de esponja que ilumina a olheira e cobre manchas. Um clássico de farmácia.",
+    "es": "El corrector con punta de esponja que ilumina las ojeras y cubre manchas. Un clásico de farmacia."
+   }
   },
   {
    "id": "essence-lash-princess",
@@ -486,7 +621,12 @@
    "search": "essence Lash Princess False Lash Effect Mascara",
    "image": "p-essence-lash-princess.jpg",
    "featured": false,
-   "added": "2026-12-16T14:46:00Z"
+   "added": "2026-12-16T14:46:00Z",
+   "why_i18n": {
+    "fr": "Des cils XXL pour le prix d'un café. Bat souvent des mascaras cinq fois plus chers.",
+    "pt": "Cílios enormes pelo preço de um café. Muitas vezes vence máscaras cinco vezes mais caras.",
+    "es": "Pestañas enormes por el precio de un café. Suele ganar a máscaras cinco veces más caras."
+   }
   },
   {
    "id": "elf-power-grip",
@@ -503,7 +643,12 @@
    "search": "e.l.f. Power Grip Primer",
    "image": "p-elf-power-grip.jpg",
    "featured": false,
-   "added": "2026-12-16T14:45:00Z"
+   "added": "2026-12-16T14:45:00Z",
+   "why_i18n": {
+    "fr": "Une base gel hydratante qui fixe le maquillage toute la journée. Sert aussi de base éclat.",
+    "pt": "Um primer em gel hidratante que fixa a maquiagem o dia todo. Também serve de base iluminadora.",
+    "es": "Un prebase en gel hidratante que fija el maquillaje todo el día. También sirve de base iluminadora."
+   }
   },
   {
    "id": "nyx-butter-gloss",
@@ -519,7 +664,12 @@
    "search": "NYX Butter Gloss",
    "image": "p-nyx-butter-gloss.jpg",
    "featured": false,
-   "added": "2026-12-16T14:44:00Z"
+   "added": "2026-12-16T14:44:00Z",
+   "why_i18n": {
+    "fr": "Gloss crémeux non collant en dizaines de teintes. Assez confortable pour la journée entière.",
+    "pt": "Gloss cremoso que não gruda, em dezenas de cores. Confortável o dia inteiro.",
+    "es": "Gloss cremoso que no pega, en decenas de tonos. Cómodo todo el día."
+   }
   },
   {
    "id": "loreal-lash-paradise",
@@ -535,7 +685,12 @@
    "search": "L'Oreal Paris Voluminous Lash Paradise Mascara",
    "image": "p-loreal-lash-paradise.jpg",
    "featured": false,
-   "added": "2026-12-16T14:43:00Z"
+   "added": "2026-12-16T14:43:00Z",
+   "why_i18n": {
+    "fr": "Volume doux et longueur qui se construisent sans paquets. Un best-seller depuis des années.",
+    "pt": "Volume macio e comprimento que se constroem sem grumos. Campeão de vendas há anos.",
+    "es": "Volumen suave y longitud que se construyen sin grumos. Superventas desde hace años."
+   }
   },
   {
    "id": "milani-baked-blush",
@@ -551,7 +706,12 @@
    "search": "Milani Cheek Kiss Liquid Blush Luminoso",
    "image": "p-milani-baked-blush.jpg",
    "featured": false,
-   "added": "2026-12-16T14:42:00Z"
+   "added": "2026-12-16T14:42:00Z",
+   "why_i18n": {
+    "fr": "Un blush liquide lumineux qui s'estompe au doigt en voile léger. Une teinte qui flatte presque toutes les carnations.",
+    "pt": "Um blush líquido iluminado que esfuma com o dedo num véu leve. Um tom que valoriza quase todo tom de pele.",
+    "es": "Un rubor líquido luminoso que se difumina con el dedo en un velo ligero. Un tono que favorece a casi todas las pieles."
+   }
   },
   {
    "id": "rt-sponge",
@@ -567,7 +727,12 @@
    "search": "Real Techniques Miracle Complexion Sponge 4 pack",
    "image": "p-rt-sponge.jpg",
    "featured": false,
-   "added": "2026-12-16T14:41:00Z"
+   "added": "2026-12-16T14:41:00Z",
+   "why_i18n": {
+    "fr": "Une éponge douce pour un fond de teint fondu, effet seconde peau. À utiliser humide.",
+    "pt": "Uma esponja macia para uma base uniforme com efeito pele. Use úmida.",
+    "es": "Una esponja suave para una base uniforme efecto piel. Úsala húmeda."
+   }
   },
   {
    "id": "tweezerman-slant",
@@ -581,7 +746,12 @@
    "search": "Tweezerman Slant Tweezer",
    "image": "p-tweezerman-slant.jpg",
    "featured": false,
-   "added": "2026-12-16T14:40:00Z"
+   "added": "2026-12-16T14:40:00Z",
+   "why_i18n": {
+    "fr": "Des pointes précises et parfaitement alignées qui attrapent chaque poil. Dure des années.",
+    "pt": "Pontas precisas e perfeitamente alinhadas que pegam cada pelinho. Dura anos.",
+    "es": "Puntas precisas y perfectamente alineadas que atrapan cada vello. Dura años."
+   }
   },
   {
    "id": "k18-mask",
@@ -595,7 +765,12 @@
    "search": "K18 Leave-In Molecular Repair Hair Mask",
    "image": "p-k18-mask.jpg",
    "featured": false,
-   "added": "2026-12-16T14:39:00Z"
+   "added": "2026-12-16T14:39:00Z",
+   "why_i18n": {
+    "fr": "Un soin sans rinçage de 4 minutes qui aide à réparer les cheveux abîmés par la décoloration, la coloration et la chaleur.",
+    "pt": "Um tratamento sem enxágue de 4 minutos que ajuda a reparar cabelos danificados por descoloração, tintura e calor.",
+    "es": "Un tratamiento sin aclarado de 4 minutos que ayuda a reparar el cabello dañado por decoloración, tinte y calor."
+   }
   },
   {
    "id": "wet-brush",
@@ -611,7 +786,12 @@
    "search": "Wet Brush Paddle Detangler",
    "image": "p-wet-brush.jpg",
    "featured": false,
-   "added": "2026-12-16T14:37:00Z"
+   "added": "2026-12-16T14:37:00Z",
+   "why_i18n": {
+    "fr": "Démêle sur cheveux mouillés ou secs avec beaucoup moins de tiraillements et de casse. Pour tous types de cheveux.",
+    "pt": "Desembaraça o cabelo molhado ou seco puxando e quebrando muito menos. Para todos os tipos de cabelo.",
+    "es": "Desenreda el pelo mojado o seco con muchos menos tirones y roturas. Para todo tipo de cabello."
+   }
   },
   {
    "id": "kitsch-pillowcase",
@@ -627,7 +807,12 @@
    "search": "Kitsch Satin Pillowcase",
    "image": "p-kitsch-pillowcase.jpg",
    "featured": false,
-   "added": "2026-12-16T14:36:00Z"
+   "added": "2026-12-16T14:36:00Z",
+   "why_i18n": {
+    "fr": "Moins de frottements : moins de frisottis, moins de plis et un brushing qui tient plus longtemps.",
+    "pt": "Menos atrito: menos frizz, menos marcas no rosto e escova que dura mais.",
+    "es": "Menos fricción: menos frizz, menos marcas y un peinado que dura más."
+   }
   },
   {
    "id": "fab-ultra-repair",
@@ -644,7 +829,12 @@
    "search": "First Aid Beauty Ultra Repair Cream",
    "image": "p-fab-ultra-repair.jpg",
    "featured": false,
-   "added": "2026-12-16T14:34:00Z"
+   "added": "2026-12-16T14:34:00Z",
+   "why_i18n": {
+    "fr": "Une crème épaisse et apaisante à l'avoine colloïdale pour les zones très sèches, rugueuses ou irritées.",
+    "pt": "Um creme espesso e calmante com aveia coloidal para áreas muito secas, ásperas ou irritadas.",
+    "es": "Una crema espesa y calmante con avena coloidal para zonas muy secas, ásperas o irritadas."
+   }
   },
   {
    "id": "eos-body-lotion",
@@ -661,7 +851,12 @@
    "search": "eos Shea Better Body Lotion Vanilla Cashmere",
    "image": "p-eos-body-lotion.jpg",
    "featured": false,
-   "added": "2026-12-16T14:33:00Z"
+   "added": "2026-12-16T14:33:00Z",
+   "why_i18n": {
+    "fr": "Lait corps léger 24 h au parfum vanille réconfortant, que tout le monde rachète.",
+    "pt": "Loção corporal leve 24 h com cheirinho de baunilha que todo mundo recompra.",
+    "es": "Loción corporal ligera 24 h con un aroma a vainilla que todos vuelven a comprar."
+   }
   }
  ],
  "amazon_tags": {
