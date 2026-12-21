@@ -139,6 +139,11 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
   .card .tags{display:none}
   .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
   .chip{flex:none}
+  .hero .wrap{padding-top:10px;padding-bottom:14px;gap:0}
+  .hero h1{font-size:34px;margin:0 0 6px}
+  .hero p{font-size:15px;margin:0}
+  .hero .cta,.visual{display:none}
+  .actions .pill{display:none}
 }
 </style>
 </head>
@@ -237,9 +242,12 @@ footer nav{display:flex;gap:18px;font-weight:600;color:var(--ink);flex-wrap:wrap
 // ===== Settings =====
 const CONFIG = {
   dataUrl: "products.json",
-  instagram: "https://www.instagram.com/glowfindshq/",
+  instagram: "https://www.instagram.com/glowfindshq_/",
   youtube: "https://www.youtube.com/@glowfindshq"
 };
+// Products shown in our Instagram posts appear first (newest post first)
+const PINNED = ["ae-3256808370202750","ae-3256808553188421","ae-3256810313079902","ae-3256811651219235","ae-3256812031996603","ae-3256809267605682","ae-3256809979155652","ae-3256812349140949","ae-3256811876869344","ae-3256809364501666","ae-3256809372275061"];
+const IG = { pt: "https://www.instagram.com/glow_achadinhos__/", other: "https://www.instagram.com/glowfindshq_/" };
 const CATS = [
   {id:"all", name:"All"}, {id:"skincare", name:"Skincare"}, {id:"makeup", name:"Makeup"},
   {id:"hair", name:"Hair"}, {id:"body", name:"Body"}, {id:"tools", name:"Tools"}
@@ -434,8 +442,9 @@ function chips(){
 async function init(){
   $("#yr").textContent = new Date().getFullYear();
   applyLang();
-  $("#lang").onchange = e => { LANG = e.target.value; try { localStorage.setItem("gf_lang", LANG); } catch(_){} applyLang(); if (all.length){ featured(); chips(); render(); } };
-  ["#igBtn","#igBtn2"].forEach(s => $(s).href = CONFIG.instagram);
+  $("#lang").onchange = e => { LANG = e.target.value; try { localStorage.setItem("gf_lang", LANG); } catch(_){} applyLang(); setIG(); if (all.length){ featured(); chips(); render(); } };
+  const setIG = () => ["#igBtn","#igBtn2"].forEach(s => { const el = $(s); if (el) el.href = LANG === "pt" ? IG.pt : IG.other; });
+  setIG();
   ["#ytBtn","#ytBtn2"].forEach(s => $(s).href = CONFIG.youtube);
   try {
     const r = await fetch(CONFIG.dataUrl + "?v=" + Date.now(), {cache:"no-store"});
@@ -445,7 +454,8 @@ async function init(){
     }
     const amzFirst = LOCAL_AMAZON();
     const w = p => ((p.store||"Amazon")==="Amazon") === amzFirst ? 0 : 1;
-    all = (data.products || []).filter(p => !p.hidden && (amzFirst || (p.store||"Amazon") !== "Amazon")).sort((a,b) => w(a) - w(b) || (b.rank||0) - (a.rank||0) || new Date(b.added) - new Date(a.added));
+    const pin = p => { const i = PINNED.indexOf(p.id); return i < 0 ? 999 : i; };
+    all = (data.products || []).filter(p => !p.hidden && (amzFirst || (p.store||"Amazon") !== "Amazon")).sort((a,b) => pin(a) - pin(b) || w(a) - w(b) || (b.rank||0) - (a.rank||0) || new Date(b.added) - new Date(a.added));
   } catch(e){
     $("#grid").innerHTML = `<div class="empty">${esc(L().err || "We couldn't load the finds right now. Please try again in a moment.")}</div>`;
     return;
